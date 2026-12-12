@@ -1,0 +1,2074 @@
+<!DOCTYPE html>
+<html lang="gu" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>શુભ વિવાહ | Shubh Vivah — Alpesh &amp; Rutvi</title>
+
+  <!-- Google Fonts: Cinzel Decorative, Cormorant Garamond, Noto Serif Gujarati, Noto Serif Devanagari, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            crimson: {
+              DEFAULT: '#5C0D1B',
+              deep: '#3B0710',
+              royal: '#7D1427',
+              light: '#9B1C31',
+            },
+            ivory: {
+              DEFAULT: '#FDF6E7',
+              parchment: '#F7EAD0',
+              warm: '#EFE0C2',
+            },
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#F3D57B',
+              pale: '#F8E9BE',
+              dark: '#9A741B',
+            }
+          },
+          fontFamily: {
+            cinzel: ['"Cinzel Decorative"', 'serif'],
+            cormorant: ['"Cormorant Garamond"', 'serif'],
+            gujarati: ['"Noto Serif Gujarati"', 'serif'],
+            devanagari: ['"Noto Serif Devanagari"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          boxShadow: {
+            'royal': '0 14px 36px -8px rgba(59, 7, 16, 0.22), 0 4px 14px -2px rgba(212, 175, 55, 0.28)',
+            'gold-glow': '0 0 24px rgba(243, 213, 123, 0.45)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Base Layout & Antique Royal Parchment Texture */
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-color: #FDF6E7;
+      color: #3B0710;
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(243, 213, 123, 0.18) 0%, transparent 45%),
+        radial-gradient(circle at 85% 35%, rgba(92, 13, 27, 0.06) 0%, transparent 50%),
+        radial-gradient(circle at 50% 85%, rgba(212, 175, 55, 0.16) 0%, transparent 50%);
+    }
+
+    /* CSS-Driven Single-Language Mode Rules (Gujarati default or English) */
+    body[data-lang="gu"] .lang-en,
+    body[data-lang="gu"] .lang-en-inline,
+    body[data-lang="gu"] .lang-en-only,
+    body[data-lang="gu"] .lang-sep {
+      display: none !important;
+    }
+    body[data-lang="en"] .lang-gu,
+    body[data-lang="en"] .lang-gu-inline,
+    body[data-lang="en"] .lang-sep {
+      display: none !important;
+    }
+
+    /* Ensure inline vs block rendering stays clean in active language */
+    body[data-lang="gu"] .lang-gu-inline {
+      display: inline !important;
+    }
+    body[data-lang="en"] .lang-en-inline,
+    body[data-lang="en"] .lang-en-only {
+      display: inline !important;
+    }
+
+    /* Subtle Mandala Slow Rotation */
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .animate-mandala {
+      animation: spinSlow 48s linear infinite;
+    }
+
+    @keyframes floatGentle {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    .animate-float {
+      animation: floatGentle 4.5s ease-in-out infinite;
+    }
+
+    /* Shimmering Metallic Gold Text */
+    .gold-shimmer-text {
+      background: linear-gradient(120deg, #9A741B 0%, #F3D57B 35%, #FFF4D2 50%, #D4AF37 70%, #8C6218 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmerText 5s linear infinite;
+    }
+    @keyframes shimmerText {
+      to { background-position: 200% center; }
+    }
+
+    /* Royal Scroll Card Double-Border Frame */
+    .royal-scroll-card {
+      position: relative;
+      background: linear-gradient(180deg, #FFFDF9 0%, #F7EAD0 100%);
+      border: 1.5px solid #D4AF37;
+      box-shadow: 0 12px 32px rgba(59, 7, 16, 0.12), inset 0 0 0 4px #FDF6E7, inset 0 0 0 5.5px rgba(212, 175, 55, 0.45);
+    }
+
+    /* Reveal on Scroll Animation */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    }
+    .reveal-section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F7EAD0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D4AF37;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body data-lang="gu" class="antialiased selection:bg-gold-pale selection:text-crimson pb-28 sm:pb-32">
+
+  <!-- Toast Notification Banner (Replaces alert() cleanly) -->
+  <div id="toast-banner" role="status" aria-live="polite" class="fixed top-16 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 transform -translate-y-3 w-[92%] max-w-md">
+    <div class="bg-crimson-deep text-ivory border border-gold-light px-4 py-3 rounded-2xl shadow-royal flex items-center gap-3 text-sm font-sans">
+      <span class="text-gold-light text-lg shrink-0">✦</span>
+      <span id="toast-message" class="font-medium tracking-wide leading-snug">Action completed</span>
+    </div>
+  </div>
+
+  <!-- Top Sticky Royal Header & Language Switcher -->
+  <header class="sticky top-0 z-40 bg-crimson-deep/95 backdrop-blur-md border-b border-gold/40 shadow-md">
+    <div class="max-w-3xl mx-auto px-2.5 sm:px-6 py-2 flex items-center justify-between gap-1.5">
+      <!-- Brand / Invocation Mini -->
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-crimson-royal border border-gold-light/60 text-gold-light font-devanagari text-sm font-bold shadow-inner shrink-0">
+          ॐ
+        </span>
+        <div class="leading-tight truncate">
+          <p class="font-devanagari text-[11px] sm:text-sm text-gold-light font-semibold tracking-wide truncate">॥ ॐ श्री गणेशाय नमः ॥</p>
+          <p class="font-cinzel text-[9px] sm:text-xs text-ivory/85 tracking-widest uppercase truncate">
+            <span class="lang-gu-inline font-gujarati">શુભ વિવાહ</span>
+            <span class="lang-sep"> • </span>
+            <span class="lang-en-inline">Shubh Vivah</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Controls: Language Switcher & Audio Toggle -->
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <!-- Language Switcher Pill (Gujarati / English only) -->
+        <div class="inline-flex rounded-full bg-crimson border border-gold/50 p-0.5 shadow-inner" role="group" aria-label="Language Switcher">
+          <button type="button" onclick="setLanguage('gu')" id="lang-gu" aria-pressed="true" class="lang-btn px-2.5 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs font-gujarati font-semibold transition-all bg-gold text-crimson-deep shadow">
+            ગુજરાતી
+          </button>
+          <button type="button" onclick="setLanguage('en')" id="lang-en" aria-pressed="false" class="lang-btn px-2.5 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs font-sans font-semibold transition-all text-gold-pale hover:text-white">
+            English
+          </button>
+        </div>
+
+        <!-- Ambient Traditional Melody Toggle -->
+        <button type="button" id="music-toggle-btn" onclick="toggleRoyalMusic()" aria-pressed="false" aria-label="Toggle Traditional Wedding Melody" title="Play / Pause Royal Raga Kalyan Ambience"
+          class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-crimson-royal border border-gold-light/70 text-gold-light flex items-center justify-center hover:bg-gold hover:text-crimson-deep transition-all shadow-md active:scale-95 shrink-0">
+          <!-- Music Off Icon -->
+          <svg id="icon-music-off" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM3 3l18 18" />
+          </svg>
+          <!-- Music On Icon -->
+          <svg id="icon-music-on" class="w-4 h-4 hidden animate-pulse" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="max-w-3xl mx-auto px-3.5 sm:px-6 pt-5 sm:pt-8 space-y-8 sm:space-y-12">
+
+    <!-- ==================== HERO ROYAL INVITATION CARD ==================== -->
+    <section class="relative rounded-3xl overflow-hidden bg-gradient-to-b from-crimson-deep via-crimson to-crimson-royal text-ivory border-2 border-gold shadow-royal p-5 sm:p-10 text-center">
+      <!-- Decorative Corner Filigree SVGs -->
+      <svg class="absolute top-3 left-3 w-10 h-10 sm:w-16 sm:h-16 text-gold-light/40 pointer-events-none" viewBox="0 0 100 100" fill="none">
+        <path d="M4 96V24C4 12.954 12.954 4 24 4H96" stroke="currentColor" stroke-width="3"/>
+        <path d="M14 96V30C14 21.163 21.163 14 30 14H96" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <circle cx="24" cy="24" r="5" fill="currentColor"/>
+      </svg>
+      <svg class="absolute top-3 right-3 w-10 h-10 sm:w-16 sm:h-16 text-gold-light/40 pointer-events-none rotate-90" viewBox="0 0 100 100" fill="none">
+        <path d="M4 96V24C4 12.954 12.954 4 24 4H96" stroke="currentColor" stroke-width="3"/>
+        <path d="M14 96V30C14 21.163 21.163 14 30 14H96" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <circle cx="24" cy="24" r="5" fill="currentColor"/>
+      </svg>
+      <svg class="absolute bottom-3 left-3 w-10 h-10 sm:w-16 sm:h-16 text-gold-light/40 pointer-events-none -rotate-90" viewBox="0 0 100 100" fill="none">
+        <path d="M4 96V24C4 12.954 12.954 4 24 4H96" stroke="currentColor" stroke-width="3"/>
+        <path d="M14 96V30C14 21.163 21.163 14 30 14H96" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <circle cx="24" cy="24" r="5" fill="currentColor"/>
+      </svg>
+      <svg class="absolute bottom-3 right-3 w-10 h-10 sm:w-16 sm:h-16 text-gold-light/40 pointer-events-none rotate-180" viewBox="0 0 100 100" fill="none">
+        <path d="M4 96V24C4 12.954 12.954 4 24 4H96" stroke="currentColor" stroke-width="3"/>
+        <path d="M14 96V30C14 21.163 21.163 14 30 14H96" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <circle cx="24" cy="24" r="5" fill="currentColor"/>
+      </svg>
+
+      <!-- Sacred Top Invocations -->
+      <div class="space-y-1 mb-4">
+        <p class="font-devanagari text-gold-light text-sm sm:text-base font-semibold tracking-wide">
+          <span>॥ ॐ श्री गणेशाय नमः ॥</span>
+          <span class="lang-sep mx-1.5 text-gold/60">&bull;</span>
+          <span class="lang-en-inline font-cormorant italic text-gold-pale">Om Shree Ganeshay Namah</span>
+        </p>
+        <p class="font-gujarati text-gold-pale/95 text-xs sm:text-sm font-medium tracking-wide">
+          <span class="lang-gu-inline">॥ શ્રી ઉમિયા માતાજી પ્રસન્ન ॥ &nbsp;&bull;&nbsp;॥ જય શ્રી કૃષ્ણ ॥</span>
+          <span class="lang-sep mx-1.5 text-gold/60">&bull;</span>
+          <span class="lang-en-inline font-cormorant italic text-gold-pale/85">Shree Umiya Mataji Prasanna &bull; Jay Shree Krishna</span>
+        </p>
+      </div>
+
+      <!-- Rotating Background Mandala Crest -->
+      <div class="relative mx-auto w-28 h-28 sm:w-36 sm:h-36 mb-4 flex items-center justify-center">
+        <svg class="absolute inset-0 w-full h-full text-gold-light/25 animate-mandala" viewBox="0 0 200 200" fill="none">
+          <circle cx="100" cy="100" r="92" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+          <circle cx="100" cy="100" r="76" stroke="currentColor" stroke-width="1"/>
+          <polygon points="100,8 122,78 192,100 122,122 100,192 78,122 8,100 78,78" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <polygon points="100,8 122,78 192,100 122,122 100,192 78,122 8,100 78,78" stroke="currentColor" stroke-width="1.2" fill="none" transform="rotate(45 100 100)"/>
+        </svg>
+        <!-- Inner Royal Emblem -->
+        <div class="relative z-10 w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-crimson-deep/90 border-2 border-gold-light flex flex-col items-center justify-center shadow-gold-glow animate-float">
+          <span class="lang-gu-inline font-gujarati text-gold-light text-2xl sm:text-3xl font-bold leading-none">શુભ</span>
+          <span class="lang-gu-inline w-8 h-[1px] bg-gold/60 my-1"></span>
+          <span class="lang-gu-inline font-gujarati text-gold-pale text-lg sm:text-xl font-semibold leading-none">વિવાહ</span>
+          <span class="lang-en-only font-cinzel text-gold-light text-xs sm:text-sm font-bold leading-tight tracking-wider">SHUBH<br/>VIVAH</span>
+        </div>
+      </div>
+
+      <!-- Sacred Sanskrit Ganesha Shloka & English Blessing -->
+      <div class="space-y-2 mb-5">
+        <p class="font-devanagari text-gold-light/95 text-sm sm:text-base max-w-lg mx-auto leading-relaxed font-medium">
+          वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br />
+          निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥
+        </p>
+        <p class="lang-en font-cormorant italic text-gold-pale/95 text-base sm:text-lg max-w-lg mx-auto leading-snug">
+          "With the boundless grace of Kuldevi Shree Umiya Mataji and the heartfelt blessings of our elders, we cordially invite you to the auspicious wedding ceremony"
+        </p>
+      </div>
+
+      <!-- Ornamental Divider -->
+      <div class="flex items-center justify-center gap-3 my-4">
+        <span class="h-[1px] w-12 sm:w-24 bg-gradient-to-r from-transparent to-gold-light"></span>
+        <span class="text-gold-light text-sm font-devanagari">❖ ॐ ❖</span>
+        <span class="h-[1px] w-12 sm:w-24 bg-gradient-to-l from-transparent to-gold-light"></span>
+      </div>
+
+      <!-- Couple Royal Names -->
+      <div class="py-2 sm:py-4 space-y-3">
+        <!-- Groom -->
+        <div>
+          <p class="font-gujarati text-gold-pale text-xs sm:text-sm tracking-wider">
+            <span class="lang-gu-inline">ચિ. અલ્પેશ </span>
+            <span class="lang-sep mx-1.5 text-gold/60">&bull;</span>
+            <span class="lang-en-inline font-cormorant italic text-base">Chi. Alpesh </span>
+          </p>
+          <h1 class="font-cinzel text-3xl sm:text-5xl font-bold tracking-wider gold-shimmer-text mt-1 leading-tight">
+            <span class="lang-gu-inline font-gujarati text-2xl sm:text-4xl">અલ્પેશ</span>
+            <span class="lang-sep text-gold-light/70 mx-2 text-2xl sm:text-3xl font-cormorant">&bull;</span>
+            <span class="lang-en-inline">Alpesh</span>
+          </h1>
+          <p class="font-cormorant text-gold-pale/90 text-sm sm:text-base tracking-widest uppercase mt-0.5">
+            <span class="lang-gu-inline font-gujarati">ગામ: આતરસુંબા</span>
+            <span class="lang-sep mx-1.5">&bull;</span>
+            <span class="lang-en-inline">Atarsumba</span>
+          </p>
+        </div>
+
+        <!-- Weds Emblem -->
+        <div class="py-1 flex items-center justify-center gap-3">
+          <span class="h-[1px] w-10 bg-gold/50"></span>
+          <span class="px-3.5 py-0.5 rounded-full border border-gold-light/60 bg-crimson-deep/85 text-gold-light font-cormorant italic text-base sm:text-lg">
+            <span class="lang-gu-inline font-gujarati not-italic text-sm">ના શુભ લગ્ન</span>
+            <span class="lang-sep mx-1.5 text-gold/60">&bull;</span>
+            <span class="lang-en-inline">weds</span>
+          </span>
+          <span class="h-[1px] w-10 bg-gold/50"></span>
+        </div>
+
+        <!-- Bride -->
+        <div>
+          <p class="font-gujarati text-gold-pale text-xs sm:text-sm tracking-wider">
+            <span class="lang-gu-inline">ચિ. રૂત્વી </span>
+            <span class="lang-sep mx-1.5 text-gold/60">&bull;</span>
+            <span class="lang-en-inline font-cormorant italic text-base">Chi. Rutvi </span>
+          </p>
+          <h2 class="font-cinzel text-3xl sm:text-5xl font-bold tracking-wider gold-shimmer-text mt-1 leading-tight">
+            <span class="lang-gu-inline font-gujarati text-2xl sm:text-4xl">રૂત્વી</span>
+            <span class="lang-sep text-gold-light/70 mx-2 text-2xl sm:text-3xl font-cormorant">&bull;</span>
+            <span class="lang-en-inline">Rutvi</span>
+          </h2>
+          <p class="font-cormorant text-gold-pale/90 text-sm sm:text-base tracking-widest uppercase mt-0.5">
+            <span class="lang-gu-inline font-gujarati">ગામ: ભગતના મુવાડા</span>
+            <span class="lang-sep mx-1.5">&bull;</span>
+            <span class="lang-en-inline">Bhagatna Muvada</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Auspicious Wedding Dates Pill -->
+      <div class="mt-5 inline-flex flex-col items-center gap-1.5 px-4 sm:px-6 py-3 rounded-2xl bg-crimson-deep/85 border border-gold-light/60 shadow-inner max-w-full">
+        <p class="lang-gu font-gujarati text-gold-light text-xs sm:text-base font-semibold leading-relaxed">
+          સંવત ૨૦૭૭ ના પોષ વદ-૧૦ ને સોમવાર તા. ૧-૨-૨૦૨૧ &nbsp;|&nbsp; પોષ વદ-૧૧ ને મંગળવાર તા. ૨-૨-૨૦૨૧
+        </p>
+        <p class="lang-en font-cormorant text-ivory text-base sm:text-lg font-semibold tracking-wide">
+          Monday, 01 February 2021 &nbsp;&bull;&nbsp; Tuesday, 02 February 2021
+        </p>
+        <span class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-gold/20 border border-gold-light/40 text-gold-pale text-[11px] sm:text-xs font-medium mt-0.5">
+          <span>✨</span>
+          <span class="lang-gu-inline font-gujarati">નવદંપતિને આશીર્વાદ આપવા પધારી શોભામાં અભિવૃદ્ધિ કરશોજી</span>
+          <span class="lang-sep">&bull;</span>
+          <span class="lang-en-inline font-sans">Grace the occasion &amp; bless the newlyweds</span>
+        </span>
+      </div>
+    </section>
+
+    <!-- ==================== COUPLE & FAMILY HERITAGE CARD ==================== -->
+    <section class="reveal-section royal-scroll-card rounded-3xl p-5 sm:p-8 text-center">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-crimson/10 border border-gold/50 text-crimson text-xs font-semibold uppercase tracking-widest mb-4">
+        <span>✦</span>
+        <span class="lang-gu-inline font-gujarati">શુભ લગ્ન આમંત્રણ</span>
+        <span class="lang-sep">|</span>
+        <span class="lang-en-inline font-cormorant">Official Wedding Invitation</span>
+        <span>✦</span>
+      </div>
+
+      <!-- Authentic Gujarati Handwritten Invitation Text -->
+      <div class="lang-gu font-gujarati text-crimson-deep text-sm sm:text-lg leading-relaxed max-w-2xl mx-auto space-y-3">
+        <p class="font-semibold text-crimson">
+          પ્રતિષ્ઠિત ગામ આતરસુંબા થી લિ. સ્વ. પુજાભાઈ મોતીભાઈ પટેલ તથા ગં.સ્વ. લક્ષ્મીબેન પુજાભાઈ પટેલના જય શ્રી કૃષ્ણ વાંચશોજી.
+        </p>
+        <p>
+          સહર્ષ જણાવવાનું કે કુળદેવી શ્રી ઉમિયા માતાજીની અસીમ કૃપાથી અમારા સુપુત્ર <strong class="text-crimson">શ્રી નરેશભાઈ પુજાભાઈ પટેલ</strong> તથા <strong class="text-crimson">અ.સૌ. નિરમાબેન નરેશભાઈ પટેલ</strong> ના સુપુત્ર
+        </p>
+        <p class="text-base sm:text-xl font-bold text-crimson py-1">
+          ચિ. અલ્પેશ ના શુભ લગ્ન ચિ. રૂત્વી
+        </p>
+        <p>
+          ગામ ભગતના મુવાડા નિવાસી <strong class="text-crimson">શ્રી કમલેશલાલ શ્રીધરદાસ પટેલ</strong> તથા <strong class="text-crimson">અ.સૌ. રેખાબેન કમલેશલાલ પટેલ</strong>ની સુપુત્રી સાથે સંવત ૨૦૭૭ ના પોષ વદ-૧૧ ને મંગળવાર તા. ૨-૨-૨૦૨૧ ના શુભદિને નિરધાર્યા છે. તો આ શુભ પ્રસંગે નવદંપતિને આશીર્વાદ આપવા પધારી શોભામાં અભિવૃદ્ધિ કરશોજી.
+        </p>
+      </div>
+
+      <div class="lang-sep my-4 flex items-center justify-center gap-2">
+        <span class="h-[1px] w-12 bg-gold/60"></span>
+        <span class="text-gold text-xs">❖</span>
+        <span class="h-[1px] w-12 bg-gold/60"></span>
+      </div>
+
+      <!-- English Translation of Authentic Invitation -->
+      <div class="lang-en font-cormorant text-crimson-deep/95 text-lg sm:text-xl leading-relaxed max-w-2xl mx-auto space-y-2">
+        <p class="font-semibold text-crimson">
+          From Village Atarsumba — Heartfelt Jay Shree Krishna greetings from the family of Late Pujabhai Motibhai Patel &amp; Gan.Swa. Laxmiben Pujabhai Patel.
+        </p>
+        <p>
+          With immense joy and the boundless grace of Kuldevi Shree Umiya Mataji, we cordially invite you to the auspicious wedding of <strong class="text-crimson font-bold">Chi. Alpesh</strong> (son of <strong class="text-crimson font-bold">Shri Nareshbhai Pujabhai Patel</strong> &amp; <strong class="text-crimson font-bold">A.Sau. Nirmaben Nareshbhai Patel</strong>) with <strong class="text-crimson font-bold">Chi. Rutvi</strong> (daughter of <strong class="text-crimson font-bold">Shri Kamleshlal Shridhardas Patel</strong> &amp; <strong class="text-crimson font-bold">A.Sau. Rekhaben Kamleshlal Patel</strong>, resident of Village Bhagatna Muvada), scheduled on the auspicious day of Samvat 2077, Posh Vad-11, Tuesday, 02-02-2021. Kindly grace this joyous occasion with your presence and bless the newlyweds.
+        </p>
+      </div>
+
+      <!-- Groom & Bride Village & Parents Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6 text-left">
+        <!-- Groom Card -->
+        <div class="rounded-2xl bg-ivory border border-gold/60 p-4 flex items-start gap-3.5 shadow-sm">
+          <div class="w-12 h-12 rounded-2xl bg-crimson text-gold-light flex items-center justify-center shrink-0 font-cinzel text-xl font-bold border border-gold mt-0.5">
+            A
+          </div>
+          <div class="min-w-0 space-y-0.5">
+            <span class="text-[11px] uppercase tracking-widest text-gold-dark font-bold block">
+              <span class="lang-gu-inline font-gujarati">વરરાજા</span>
+              <span class="lang-sep"> &bull; </span>
+              <span class="lang-en-inline">The Groom</span>
+            </span>
+            <h3 class="font-cinzel text-base sm:text-lg font-bold text-crimson">
+              <span class="lang-gu-inline font-gujarati">ચિ. અલ્પેશ</span>
+              <span class="lang-sep text-gold mx-1">/</span>
+              <span class="lang-en-inline">Chi. Alpesh</span>
+            </h3>
+            <p class="lang-gu font-gujarati text-xs text-crimson-deep/90 leading-snug">
+              શ્રી નરેશભાઈ પુજાભાઈ પટેલ તથા અ.સૌ. નિરમાબેન નરેશભાઈ પટેલના સુપુત્ર
+            </p>
+            <p class="lang-en font-cormorant text-sm text-crimson-deep/90 leading-snug">
+              S/o Shri Nareshbhai Pujabhai Patel &amp; A.Sau. Nirmaben Nareshbhai Patel
+            </p>
+            <p class="text-xs sm:text-sm text-crimson font-semibold pt-0.5">
+              <span class="lang-gu-inline font-gujarati">ગામ: આતરસુંબા</span>
+              <span class="lang-sep"> | </span>
+              <span class="lang-en-inline font-cormorant text-base">Village: Atarsumba</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Bride Card -->
+        <div class="rounded-2xl bg-ivory border border-gold/60 p-4 flex items-start gap-3.5 shadow-sm">
+          <div class="w-12 h-12 rounded-2xl bg-crimson text-gold-light flex items-center justify-center shrink-0 font-cinzel text-xl font-bold border border-gold mt-0.5">
+            R
+          </div>
+          <div class="min-w-0 space-y-0.5">
+            <span class="text-[11px] uppercase tracking-widest text-gold-dark font-bold block">
+              <span class="lang-gu-inline font-gujarati">કન્યા</span>
+              <span class="lang-sep"> &bull; </span>
+              <span class="lang-en-inline">The Bride</span>
+            </span>
+            <h3 class="font-cinzel text-base sm:text-lg font-bold text-crimson">
+              <span class="lang-gu-inline font-gujarati">ચિ. રૂત્વી</span>
+              <span class="lang-sep text-gold mx-1">/</span>
+              <span class="lang-en-inline">Chi. Rutvi</span>
+            </h3>
+            <p class="lang-gu font-gujarati text-xs text-crimson-deep/90 leading-snug">
+              શ્રી કમલેશલાલ શ્રીધરદાસ પટેલ તથા અ.સૌ. રેખાબેન કમલેશલાલ પટેલની સુપુત્રી
+            </p>
+            <p class="lang-en font-cormorant text-sm text-crimson-deep/90 leading-snug">
+              D/o Shri Kamleshlal Shridhardas Patel &amp; A.Sau. Rekhaben Kamleshlal Patel
+            </p>
+            <p class="text-xs sm:text-sm text-crimson font-semibold pt-0.5">
+              <span class="lang-gu-inline font-gujarati">ગામ: ભગતના મુવાડા</span>
+              <span class="lang-sep"> | </span>
+              <span class="lang-en-inline font-cormorant text-base">Village: Bhagatna Muvada</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COMPLETE WEDDING SCHEDULE ==================== -->
+    <section id="schedule-section" class="reveal-section space-y-6">
+      <div class="text-center space-y-1">
+        <p class="font-gujarati text-gold-dark text-sm font-semibold">
+          <span class="lang-gu-inline">॥ માંગલિક પ્રસંગો ॥</span>
+          <span class="lang-sep"> &bull; </span>
+          <span class="lang-en-inline font-cormorant italic text-base">Mangalik Prasango</span>
+        </p>
+        <h2 class="font-cinzel text-2xl sm:text-3xl font-bold text-crimson">
+          <span class="lang-gu-inline font-gujarati">માંગલિક પ્રસંગો</span>
+          <span class="lang-sep text-gold mx-1.5">&bull;</span>
+          <span class="lang-en-inline">Wedding Ceremonies</span>
+        </h2>
+        <p class="font-cormorant text-crimson-deep/85 text-base sm:text-lg">
+          <span class="lang-gu-inline font-gujarati text-xs sm:text-sm">દરેક શુભ પ્રસંગ તમારા ફોનના કેલેન્ડરમાં સાચવો</span>
+          <span class="lang-sep"> &bull; </span>
+          <span class="lang-en-inline">Save each auspicious ceremony directly to your phone calendar</span>
+        </p>
+      </div>
+
+      <!-- Day Filter Tabs -->
+      <div class="flex flex-wrap justify-center gap-2 sm:gap-3">
+        <button type="button" onclick="filterSchedule('all')" id="tab-all" class="sched-tab px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all bg-crimson text-gold-light border border-gold shadow">
+          <span class="lang-gu-inline font-gujarati">બધા પ્રસંગો</span>
+          <span class="lang-sep"> / </span>
+          <span class="lang-en-inline">All Events</span>
+        </button>
+        <button type="button" onclick="filterSchedule('day1')" id="tab-day1" class="sched-tab px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all bg-ivory-parchment text-crimson border border-gold/60 hover:border-crimson">
+          <span class="lang-gu-inline font-gujarati">દિવસ ૧ (તા. ૧-૨-૨૦૨૧)</span>
+          <span class="lang-sep"> / </span>
+          <span class="lang-en-inline">Day 1 (01 Feb)</span>
+        </button>
+        <button type="button" onclick="filterSchedule('day2')" id="tab-day2" class="sched-tab px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all bg-ivory-parchment text-crimson border border-gold/60 hover:border-crimson">
+          <span class="lang-gu-inline font-gujarati">દિવસ ૨ (તા. ૨-૨-૨૦૨૧)</span>
+          <span class="lang-sep"> / </span>
+          <span class="lang-en-inline">Day 2 (02 Feb)</span>
+        </button>
+      </div>
+
+      <!-- DAY 1 CARD -->
+      <div id="day1-card" class="royal-scroll-card rounded-3xl overflow-hidden">
+        <!-- Day 1 Banner Header -->
+        <div class="bg-gradient-to-r from-crimson-deep via-crimson to-crimson-royal text-ivory px-4 sm:px-7 py-4 border-b border-gold flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/20 border border-gold-light/50 text-gold-light text-xs font-semibold mb-1">
+              <span class="lang-gu-inline font-gujarati">પ્રથમ દિવસ</span>
+              <span class="lang-sep"> &bull; </span>
+              <span class="lang-en-inline">DAY 01</span>
+            </span>
+            <h3 class="lang-gu font-gujarati text-lg sm:text-xl font-bold text-gold-pale">
+              સંવત ૨૦૭૭ ના પોષ વદ-૧૦ ને સોમવાર તા. ૧-૨-૨૦૨૧ ના શુભ દિને
+            </h3>
+            <p class="lang-en font-cinzel text-sm sm:text-base text-ivory/95 tracking-wide">
+              Posh Vad-10, Monday, 01 February 2021
+            </p>
+          </div>
+          <button type="button" onclick="downloadDayICS('day1')" class="self-start sm:self-center inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-gold text-crimson-deep hover:bg-gold-light font-semibold text-xs sm:text-sm transition-all shadow active:scale-95 shrink-0">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            <span>
+              <span class="lang-gu-inline font-gujarati">દિવસ ૧ સાચવો</span>
+              <span class="lang-sep"> / </span>
+              <span class="lang-en-inline">Save Day 1 (.ics)</span>
+            </span>
+          </button>
+        </div>
+
+        <!-- Day 1 Timeline Items -->
+        <div class="p-4 sm:p-7 space-y-5 relative">
+          <!-- Vertical Gold Line -->
+          <div class="absolute left-6 sm:left-9 top-8 bottom-8 w-[2px] bg-gradient-to-b from-gold via-gold/60 to-gold/20"></div>
+
+          <!-- Event 1: Ganesh Sthapana -->
+          <div class="relative pl-9 sm:pl-12 flex flex-col sm:flex-row sm:items-start justify-between gap-2.5 pb-4 border-b border-gold/25">
+            <span class="absolute left-0 sm:left-0.5 top-1 w-5 h-5 rounded-full bg-crimson border-2 border-gold-light flex items-center justify-center text-[10px] text-gold-light font-bold shadow">૧</span>
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                <h4 class="lang-gu-inline font-gujarati text-base sm:text-lg font-bold text-crimson">ગણેશ સ્થાપના</h4>
+                <span class="lang-sep text-gold-dark font-bold">&bull;</span>
+                <h4 class="lang-en-inline font-cinzel text-base sm:text-lg font-bold text-crimson-deep">Ganesh Sthapana</h4>
+              </div>
+              <p class="text-xs sm:text-sm font-semibold text-gold-dark">
+                <span class="lang-gu-inline font-gujarati">સવારે ૬-૪૫ કલાકે &bull; આતરસુંબા</span>
+                <span class="lang-sep"> | </span>
+                <span class="lang-en-inline font-sans">6:45 AM &bull; Atarsumba</span>
+              </p>
+              <p class="lang-gu font-gujarati text-xs sm:text-sm text-crimson-deep/85 leading-relaxed">
+                વિઘ્નહર્તા શ્રી ગણેશજીની પૂજા અને સ્થાપના સાથે માંગલિક પ્રસંગોનો શુભારંભ.
+              </p>
+              <p class="lang-en font-cormorant text-sm sm:text-base text-crimson-deep/85 leading-snug">
+                Auspicious commencement of wedding rituals with Lord Ganesha's worship and installation.
+              </p>
+            </div>
+            <button type="button" onclick="downloadSingleEventICS('Ganesh Sthapana - Alpesh & Rutvi', '20210201T064500', '20210201T071500', 'Atarsumba, Gujarat', 'Auspicious Ganesh Sthapana ceremony for Alpesh & Rutvi')"
+              class="self-start sm:self-center shrink-0 text-xs font-semibold text-crimson hover:text-gold-dark bg-ivory border border-gold/60 px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 transition active:scale-95">
+              <span>+ <span class="lang-gu-inline font-gujarati">કેલેન્ડર</span><span class="lang-sep">/</span><span class="lang-en-inline">Calendar</span></span>
+            </button>
+          </div>
+
+          <!-- Event 2: Mandap Muhurat -->
+          <div class="relative pl-9 sm:pl-12 flex flex-col sm:flex-row sm:items-start justify-between gap-2.5 pb-4 border-b border-gold/25">
+            <span class="absolute left-0 sm:left-0.5 top-1 w-5 h-5 rounded-full bg-crimson border-2 border-gold-light flex items-center justify-center text-[10px] text-gold-light font-bold shadow">૨</span>
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                <h4 class="lang-gu-inline font-gujarati text-base sm:text-lg font-bold text-crimson">મંડપ મુહૂર્ત</h4>
+                <span class="lang-sep text-gold-dark font-bold">&bull;</span>
+                <h4 class="lang-en-inline font-cinzel text-base sm:text-lg font-bold text-crimson-deep">Mandap Muhurat</h4>
+              </div>
+              <p class="text-xs sm:text-sm font-semibold text-gold-dark">
+                <span class="lang-gu-inline font-gujarati">સવારે ૭-૧૫ કલાકે &bull; આતરસુંબા</span>
+                <span class="lang-sep"> | </span>
+                <span class="lang-en-inline font-sans">7:15 AM &bull; Atarsumba</span>
+              </p>
+              <p class="lang-gu font-gujarati text-xs sm:text-sm text-crimson-deep/85 leading-relaxed">
+                વૈદિક મંત્રોચ્ચાર સાથે પવિત્ર લગ્ન મંડપનું સ્થાપન.
+              </p>
+              <p class="lang-en font-cormorant text-sm sm:text-base text-crimson-deep/85 leading-snug">
+                Sacred sanctification of the wedding canopy amidst Vedic chants.
+              </p>
+            </div>
+            <button type="button" onclick="downloadSingleEventICS('Mandap Muhurat - Alpesh & Rutvi', '20210201T071500', '20210201T083000', 'Atarsumba, Gujarat', 'Sacred Mandap Muhurat ceremony')"
+              class="self-start sm:self-center shrink-0 text-xs font-semibold text-crimson hover:text-gold-dark bg-ivory border border-gold/60 px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 transition active:scale-95">
+              <span>+ <span class="lang-gu-inline font-gujarati">કેલેન્ડર</span><span class="lang-sep">/</span><span class="lang-en-inline">Calendar</span></span>
+            </button>
+          </div>
+
+          <!-- Event 3: Rudhu Mameru -->
+          <div class="relative pl-9 sm:pl-12 flex flex-col sm:flex-row sm:items-start justify-between gap-2.5 pb-4 border-b border-gold/25">
+            <span class="absolute left-0 sm:left-0.5 top-1 w-5 h-5 rounded-full bg-crimson border-2 border-gold-light flex items-center justify-center text-[10px] text-gold-light font-bold shadow">૩</span>
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                <h4 class="lang-gu-inline font-gujarati text-base sm:text-lg font-bold text-crimson">રૂડું મામેરું</h4>
+                <span class="lang-sep text-gold-dark font-bold">&bull;</span>
+                <h4 class="lang-en-inline font-cinzel text-base sm:text-lg font-bold text-crimson-deep">Rudhu Mameru</h4>
+              </div>
+              <p class="text-xs sm:text-sm font-semibold text-gold-dark">
+                <span class="lang-gu-inline font-gujarati">સવારે ૧૦-૦૦ કલાકે &bull; આતરસુંબા</span>
+                <span class="lang-sep"> | </span>
+                <span class="lang-en-inline font-sans">10:00 AM &bull; Atarsumba</span>
+              </p>
+              <p class="lang-gu font-gujarati text-xs sm:text-sm text-crimson-deep/90 leading-relaxed">
+                કરકરીયા નિવાસી <strong>શ્રી રણછોડદાસ મુળજીદાસ પટેલ (દાદાજી)</strong>, <strong>મહેશલાલ રણછોડદાસ (મામા)</strong>, <strong>સોનલબેન મહેશલાલ (મામી)</strong> પટેલ પરિવાર શોભાવશે.
+              </p>
+              <p class="lang-en font-cormorant text-sm sm:text-base text-crimson-deep/90 leading-snug">
+                Graced by Karkariya resident <strong>Shri Ranchhoddas Muljidas Patel (Dadaji)</strong>, <strong>Maheshlal Ranchhoddas (Mama)</strong>, &amp; <strong>Sonalben Maheshlal (Mami)</strong> Patel family.
+              </p>
+            </div>
+            <button type="button" onclick="downloadSingleEventICS('Rudhu Mameru - Alpesh & Rutvi', '20210201T100000', '20210201T103000', 'Atarsumba, Gujarat', 'Rudhu Mameru graced by Karkariya resident Shri Ranchhoddas Muljidas Patel family')"
+              class="self-start sm:self-center shrink-0 text-xs font-semibold text-crimson hover:text-gold-dark bg-ivory border border-gold/60 px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 transition active:scale-95">
+              <span>+ <span class="lang-gu-inline font-gujarati">કેલેન્ડર</span><span class="lang-sep">/</span><span class="lang-en-inline">Calendar</span></span>
+            </button>
+          </div>
+
+          <!-- Event 4: Svaruchi Bhojan (Highlighted Venue) -->
+          <div class="relative pl-9 sm:pl-12 flex flex-col sm:flex-row sm:items-start justify-between gap-2.5 pb-4 border-b border-gold/25">
+            <span class="absolute left-0 sm:left-0.5 top-1 w-5 h-5 rounded-full bg-gold border-2 border-crimson flex items-center justify-center text-[10px] text-crimson-deep font-bold shadow">૪</span>
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                <h4 class="lang-gu-inline font-gujarati text-base sm:text-lg font-bold text-crimson">સ્વરુચિ ભોજન</h4>
+                <span class="lang-sep text-gold-dark font-bold">&bull;</span>
+                <h4 class="lang-en-inline font-cinzel text-base sm:text-lg font-bold text-crimson-deep">Svaruchi Bhojan</h4>
+              </div>
+              <p class="text-xs sm:text-sm font-semibold text-gold-dark">
+                <span class="lang-gu-inline font-gujarati">સવારે ૧૦-૩૦ કલાકે</span>
+                <span class="lang-sep"> | </span>
+                <span class="lang-en-inline font-sans">10:30 AM</span>
+              </p>
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-crimson/10 border border-gold/50 text-crimson-deep text-xs sm:text-sm font-semibold">
+                <span>📍</span>
+                <span class="lang-gu-inline font-gujarati">સ્થળ: શ્રીમાળી વાડી, આતરસુંબા</span>
+                <span class="lang-sep">&bull;</span>
+                <span class="lang-en-inline font-cormorant">Shrimali Wadi, Atarsumba</span>
+              </div>
+              <p class="lang-gu font-gujarati text-xs sm:text-sm text-crimson-deep/85 leading-relaxed pt-0.5">
+                આપ સૌ સ્નેહીજનો માટે પ્રીતિભોજન.
+              </p>
+              <p class="lang-en font-cormorant text-sm sm:text-base text-crimson-deep/85 leading-snug">
+                Festive wedding feast for all cherished guests and family.
+              </p>
+            </div>
+            <button type="button" onclick="downloadSingleEventICS('Svaruchi Bhojan - Alpesh & Rutvi', '20210201T103000', '20210201T130000', 'Shrimali Wadi, Atarsumba, Gujarat', 'Wedding Feast (Svaruchi Bhojan) at Shrimali Wadi, Atarsumba')"
+              class="self-start sm:self-center shrink-0 text-xs font-semibold text-crimson hover:text-gold-dark bg-ivory border border-gold/60 px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 transition active:scale-95">
+              <span>+ <span class="lang-gu-inline font-gujarati">કેલેન્ડર</span><span class="lang-sep">/</span><span class="lang-en-inline">Calendar</span></span>
+            </button>
+          </div>
+
+          <!-- Event 5: Grah Shanti -->
+          <div class="relative pl-9 sm:pl-12 flex flex-col sm:flex-row sm:items-start justify-between gap-2.5 pb-4 border-b border-gold/25">
+            <span class="absolute left-0 sm:left-0.5 top-1 w-5 h-5 rounded-full bg-crimson border-2 border-gold-light flex items-center justify-center text-[10px] text-gold-light font-bold shadow">૫</span>
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                <h4 class="lang-gu-inline font-gujarati text-base sm:text-lg font-bold text-crimson">ગ્રહશાંતિ</h4>
+                <span class="lang-sep text-gold-dark font-bold">&bull;</span>
+                <h4 class="lang-en-inline font-cinzel text-base sm:text-lg font-bold text-crimson-deep">Grah Shanti</h4>
+              </div>
+              <p class="text-xs sm:text-sm font-semibold text-gold-dark">
+                <span class="lang-gu-inline font-gujarati">બપોરે ૧-૦૦ કલાકે &bull; આતરસુંબા</span>
+                <span class="lang-sep"> | </span>
+                <span class="lang-en-inline font-sans">1:00 PM &bull; Atarsumba</span>
+              </p>
+              <p class="lang-gu font-gujarati text-xs sm:text-sm text-crimson-deep/85 leading-relaxed">
+                નવગ્રહોની શાંતિ અને સુખ-સમૃદ્ધિ માટે પવિત્ર હવન અને પૂજન.
+              </p>
+              <p class="lang-en font-cormorant text-sm sm:text-base text-crimson-deep/85 leading-snug">
+                Sacred fire ritual seeking celestial harmony, peace, and prosperity.
+              </p>
+            </div>
+            <button type="button" onclick="downloadSingleEventICS('Grah Shanti - Alpesh & Rutvi', '20210201T130000', '20210201T160000', 'Atarsumba, Gujarat', 'Sacred Grah Shanti Puja at Atarsumba')"
+              class="self-start sm:self-center shrink-0 text-xs font-semibold text-crimson hover:text-gold-dark bg-ivory border border-gold/60 px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 transition active:scale-95">
+              <span>+ <span class="lang-gu-inline font-gujarati">કેલેન્ડર</span><span class="lang-sep">/</span><span class="lang-en-inline">Calendar</span></span>
+            </button>
+          </div>
+
+          <!-- Event 6: Varghodo -->
+          <div class="relative pl-9 sm:pl-12 flex flex-col sm:flex-row sm:items-start justify-between gap-2.5">
+            <span class="absolute left-0 sm:left-0.5 top-1 w-5 h-5 rounded-full bg-crimson border-2 border-gold-light flex items-center justify-center text-[10px] text-gold-light font-bold shadow">૬</span>
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                <h4 class="lang-gu-inline font-gujarati text-base sm:text-lg font-bold text-crimson">વરઘોડો</h4>
+                <span class="lang-sep text-gold-dark font-bold">&bull;</span>
+                <h4 class="lang-en-inline font-cinzel text-base sm:text-lg font-bold text-crimson-deep">Varghodo</h4>
+              </div>
+              <p class="text-xs sm:text-sm font-semibold text-gold-dark">
+                <span class="lang-gu-inline font-gujarati">રાત્રે ૯-૦૦ કલાકે &bull; આતરસુંબા</span>
+                <span class="lang-sep"> | </span>
+                <span class="lang-en-inline font-sans">9:00 PM &bull; Atarsumba</span>
+              </p>
+              <p class="lang-gu font-gujarati text-xs sm:text-sm text-crimson-deep/85 leading-relaxed">
+                ઢોલ-નગારા અને ઉત્સાહભેર ભવ્ય વરઘોડો.
+              </p>
+              <p class="lang-en font-cormorant text-sm sm:text-base text-crimson-deep/85 leading-snug">
+                Joyous royal wedding procession with traditional dhol and celebration.
+              </p>
+            </div>
+            <button type="button" onclick="downloadSingleEventICS('Varghodo - Alpesh & Rutvi', '20210201T210000', '20210201T233000', 'Atarsumba, Gujarat', 'Grand Groom Procession (Varghodo) at Atarsumba')"
+              class="self-start sm:self-center shrink-0 text-xs font-semibold text-crimson hover:text-gold-dark bg-ivory border border-gold/60 px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 transition active:scale-95">
+              <span>+ <span class="lang-gu-inline font-gujarati">કેલેન્ડર</span><span class="lang-sep">/</span><span class="lang-en-inline">Calendar</span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 2 CARD -->
+      <div id="day2-card" class="royal-scroll-card rounded-3xl overflow-hidden">
+        <!-- Day 2 Banner Header -->
+        <div class="bg-gradient-to-r from-crimson-deep via-crimson to-crimson-royal text-ivory px-4 sm:px-7 py-4 border-b border-gold flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/25 border border-gold-light/60 text-gold-light text-xs font-semibold mb-1">
+              <span class="lang-gu-inline font-gujarati">દ્વિતીય દિવસ &bull; શુભ લગ્ન</span>
+              <span class="lang-sep"> &bull; </span>
+              <span class="lang-en-inline">DAY 02 &bull; WEDDING DAY</span>
+            </span>
+            <h3 class="lang-gu font-gujarati text-lg sm:text-xl font-bold text-gold-pale">
+              સંવત ૨૦૭૭ ના પોષ વદ-૧૧ ને મંગળવાર તા. ૨-૨-૨૦૨૧ ના શુભ દિને
+            </h3>
+            <p class="lang-en font-cinzel text-sm sm:text-base text-ivory/95 tracking-wide">
+              Posh Vad-11, Tuesday, 02 February 2021
+            </p>
+          </div>
+          <button type="button" onclick="downloadDayICS('day2')" class="self-start sm:self-center inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-gold text-crimson-deep hover:bg-gold-light font-semibold text-xs sm:text-sm transition-all shadow active:scale-95 shrink-0">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            <span>
+              <span class="lang-gu-inline font-gujarati">દિવસ ૨ સાચવો</span>
+              <span class="lang-sep"> / </span>
+              <span class="lang-en-inline">Save Day 2 (.ics)</span>
+            </span>
+          </button>
+        </div>
+
+        <!-- Day 2 Timeline Items -->
+        <div class="p-4 sm:p-7 space-y-5 relative">
+          <div class="absolute left-6 sm:left-9 top-8 bottom-8 w-[2px] bg-gradient-to-b from-gold via-gold/60 to-gold/20"></div>
+
+          <!-- Event 1: Jaan Prasthan -->
+          <div class="relative pl-9 sm:pl-12 flex flex-col sm:flex-row sm:items-start justify-between gap-2.5 pb-4 border-b border-gold/25">
+            <span class="absolute left-0 sm:left-0.5 top-1 w-5 h-5 rounded-full bg-crimson border-2 border-gold-light flex items-center justify-center text-[10px] text-gold-light font-bold shadow">૧</span>
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                <h4 class="lang-gu-inline font-gujarati text-base sm:text-lg font-bold text-crimson">જાન પ્રસ્થાન</h4>
+                <span class="lang-sep text-gold-dark font-bold">&bull;</span>
+                <h4 class="lang-en-inline font-cinzel text-base sm:text-lg font-bold text-crimson-deep">Jaan Prasthan</h4>
+              </div>
+              <p class="text-xs sm:text-sm font-semibold text-gold-dark">
+                <span class="lang-gu-inline font-gujarati">તા. ૨-૨-૨૦૨૧ ના સવારે ૧૦-૦૦ કલાકે</span>
+                <span class="lang-sep"> | </span>
+                <span class="lang-en-inline font-sans">Tuesday, 02 Feb 2021 at 10:00 AM</span>
+              </p>
+              <p class="lang-gu font-gujarati text-xs sm:text-sm text-crimson-deep/90 leading-relaxed">
+                તા. ૨-૨-૨૦૨૧ ના સવારે ૧૦-૦૦ કલાકે આતરસુંબાથી નીકળી ભગતના મુવાડા મુકામે જશે.
+              </p>
+              <p class="lang-en font-cormorant text-sm sm:text-base text-crimson-deep/90 leading-snug">
+                Groom's wedding procession departs from Atarsumba at 10:00 AM to Bhagatna Muvada.
+              </p>
+            </div>
+            <button type="button" onclick="downloadSingleEventICS('Jaan Prasthan - Alpesh & Rutvi', '20210202T100000', '20210202T113000', 'Atarsumba to Bhagatna Muvada, Gujarat', 'Jaan Prasthan departing from Atarsumba at 10:00 AM to Bhagatna Muvada')"
+              class="self-start sm:self-center shrink-0 text-xs font-semibold text-crimson hover:text-gold-dark bg-ivory border border-gold/60 px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 transition active:scale-95">
+              <span>+ <span class="lang-gu-inline font-gujarati">કેલેન્ડર</span><span class="lang-sep">/</span><span class="lang-en-inline">Calendar</span></span>
+            </button>
+          </div>
+
+          <!-- Event 2: Shubh Vivah / Hasta Melap -->
+          <div class="relative pl-9 sm:pl-12 flex flex-col sm:flex-row sm:items-start justify-between gap-2.5">
+            <span class="absolute left-0 sm:left-0.5 top-1 w-5 h-5 rounded-full bg-gold border-2 border-crimson flex items-center justify-center text-[10px] text-crimson-deep font-bold shadow">૨</span>
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                <h4 class="lang-gu-inline font-gujarati text-base sm:text-lg font-bold text-crimson">શુભ વિવાહ / હસ્તમેળાપ</h4>
+                <span class="lang-sep text-gold-dark font-bold">&bull;</span>
+                <h4 class="lang-en-inline font-cinzel text-base sm:text-lg font-bold text-crimson-deep">Shubh Vivah / Hasta Melap</h4>
+              </div>
+              <p class="text-xs sm:text-sm font-semibold text-gold-dark">
+                <span class="lang-gu-inline font-gujarati">મંગળવાર તા. ૨-૨-૨૦૨૧ ના બપોરે ૧૨-૩૯ કલાકે</span>
+                <span class="lang-sep"> | </span>
+                <span class="lang-en-inline font-sans">Tuesday, 02 February 2021 at 12:39 PM</span>
+              </p>
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-crimson/10 border border-gold/50 text-crimson-deep text-xs sm:text-sm font-semibold">
+                <span>📍</span>
+                <span class="lang-gu-inline font-gujarati">સ્થળ: ભગતના મુવાડા મુકામે</span>
+                <span class="lang-sep">&bull;</span>
+                <span class="lang-en-inline font-cormorant">At Bhagatna Muvada</span>
+              </div>
+              <p class="lang-gu font-gujarati text-xs sm:text-sm text-crimson-deep/85 leading-relaxed pt-0.5">
+                પવિત્ર અગ્નિની સાક્ષીએ સપ્તપદી અને હસ્તમેળાપ.
+              </p>
+              <p class="lang-en font-cormorant text-sm sm:text-base text-crimson-deep/85 leading-snug">
+                Sacred union, Hasta Melap, and Saptapadi vows around the holy fire at Bhagatna Muvada.
+              </p>
+            </div>
+            <button type="button" onclick="downloadSingleEventICS('Shubh Vivah & Hasta Melap - Alpesh & Rutvi', '20210202T123900', '20210202T143000', 'Bhagatna Muvada, Gujarat', 'Auspicious Shubh Vivah & Hasta Melap of Alpesh & Rutvi at Bhagatna Muvada at 12:39 PM')"
+              class="self-start sm:self-center shrink-0 text-xs font-semibold text-crimson hover:text-gold-dark bg-ivory border border-gold/60 px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 transition active:scale-95">
+              <span>+ <span class="lang-gu-inline font-gujarati">કેલેન્ડર</span><span class="lang-sep">/</span><span class="lang-en-inline">Calendar</span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FAMILY ROSTER: સ્નેહાધિન & દર્શનાભિલાષી ==================== -->
+    <section id="family-section" class="reveal-section royal-scroll-card rounded-3xl p-5 sm:p-8 space-y-6">
+      <div class="text-center space-y-1">
+        <p class="font-gujarati text-gold-dark text-sm font-semibold">
+          <span class="lang-gu-inline">॥ પરિવારજનો ॥</span>
+          <span class="lang-sep"> &bull; </span>
+          <span class="lang-en-inline font-cormorant italic text-base">With Warm Regards From Our Family</span>
+        </p>
+        <h2 class="font-cinzel text-2xl sm:text-3xl font-bold text-crimson">
+          <span class="lang-gu-inline font-gujarati">સ્નેહાધિન અને દર્શનાભિલાષી</span>
+          <span class="lang-sep text-gold mx-1.5">&bull;</span>
+          <span class="lang-en-inline">Snehadhin &amp; Darshanabhilashi</span>
+        </h2>
+      </div>
+
+      <!-- સ્નેહાધિન (Snehadhin) -->
+      <div class="rounded-2xl bg-ivory/90 border border-gold/60 p-4 sm:p-6 space-y-4">
+        <div class="text-center border-b border-gold/40 pb-2.5">
+          <h3 class="font-gujarati text-lg sm:text-xl font-bold text-crimson">
+            <span class="lang-gu-inline">સ્નેહાધિન</span>
+            <span class="lang-sep text-gold mx-1.5">&bull;</span>
+            <span class="lang-en-inline font-cinzel text-base sm:text-lg">Snehadhin</span>
+          </h3>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 text-sm sm:text-base">
+          <!-- Column 1 -->
+          <div class="space-y-2">
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">વિજયભાઈ પુજાભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">Vijaybhai Pujabhai Patel</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">વેદાંગ વિજયભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">Vedang Vijaybhai Patel</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">મહેન્દ્રભાઈ કનુભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">Mahendrabhai Kanubhai Patel</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">સ્મીત મહેન્દ્રભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">Smit Mahendrabhai Patel</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="space-y-2">
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">અરવિંદભાઈ નટવરભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">Arvindbhai Natvarbhai Patel</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">સતીષભાઈ નટવરભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">Satishbhai Natvarbhai Patel</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">નિલેશ અરવિંદભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">Nilesh Arvindbhai Patel</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">હર્ષ સતીષભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">Harsh Satishbhai Patel</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bhanjo Highlight -->
+        <div class="pt-1 text-center">
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-crimson/10 border border-gold/60 text-crimson font-semibold">
+            <span>❖</span>
+            <span class="lang-gu-inline font-gujarati text-sm">સ્મીત ચેતનકુમાર (ભાણો)</span>
+            <span class="lang-sep">&bull;</span>
+            <span class="lang-en-inline font-cormorant text-base">Smit Chetankumar (Bhanjo / Nephew)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- દર્શનાભિલાષી (Darshanabhilashi) -->
+      <div class="rounded-2xl bg-ivory/90 border border-gold/60 p-4 sm:p-6 space-y-4">
+        <div class="text-center border-b border-gold/40 pb-2.5">
+          <h3 class="font-gujarati text-lg sm:text-xl font-bold text-crimson">
+            <span class="lang-gu-inline">દર્શનાભિલાષી</span>
+            <span class="lang-sep text-gold mx-1.5">&bull;</span>
+            <span class="lang-en-inline font-cinzel text-base sm:text-lg">Darshanabhilashi</span>
+          </h3>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 text-sm sm:text-base">
+          <!-- Column 1 -->
+          <div class="space-y-2">
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">અ.સૌ. સ્નેહલબેન વિજયભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">A.Sau. Snehalben Vijaybhai Patel</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">કુમારી કૃપાલી નરેશભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">Kumari Krupali Nareshbhai Patel</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">ગં.સ્વ. પાર્વતીબેન કનુભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">G.Sw. Parvatiben Kanubhai Patel</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">અ.સૌ. રમીલાબેન મહેન્દ્રભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">A.Sau. Ramilaben Mahendrabhai Patel</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">કુમારી જાનકી મહેન્દ્રભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">Kumari Janki Mahendrabhai Patel</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">કુમારી શિયા મહેન્દ્રભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">Kumari Shiya Mahendrabhai Patel</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="space-y-2">
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">અ.સૌ. ભારતીબેન અરવિંદભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">A.Sau. Bhartiben Arvindbhai Patel</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">અ.સૌ. નિરૂપાબેન સતીષભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">A.Sau. Nirupaben Satishbhai Patel</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">અ.સૌ. કિંજલબેન નિલેશભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">A.Sau. Kinjalben Nileshbhai Patel</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 border border-gold/35">
+              <span class="text-gold-dark text-xs">✦</span>
+              <div>
+                <p class="lang-gu font-gujarati font-semibold text-crimson-deep text-sm">કુમારી ધ્રુવી સતીષભાઈ પટેલ</p>
+                <p class="lang-en font-cormorant text-crimson-deep/90 text-base">Kumari Dhruvi Satishbhai Patel</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VENUES & GOOGLE MAPS DIRECTIONS ==================== -->
+    <section id="venues-section" class="reveal-section space-y-5">
+      <div class="text-center space-y-1">
+        <p class="font-gujarati text-gold-dark text-sm font-semibold">
+          <span class="lang-gu-inline">॥ લગ્ન સ્થળ અને દિશા નિર્દેશ ॥</span>
+          <span class="lang-sep"> &bull; </span>
+          <span class="lang-en-inline font-cormorant italic text-base">Sacred Venues &amp; Map Navigation</span>
+        </p>
+        <h2 class="font-cinzel text-2xl sm:text-3xl font-bold text-crimson">
+          <span class="lang-gu-inline font-gujarati">શુભ સ્થળ</span>
+          <span class="lang-sep text-gold mx-1.5">&bull;</span>
+          <span class="lang-en-inline">Venues &amp; Directions</span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <!-- Venue 1: Shrimali Wadi, Atarsumba -->
+        <div class="royal-scroll-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between gap-4">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-crimson text-gold-light text-xs font-semibold">
+                <span class="lang-gu-inline font-gujarati">દિવસ ૧ &bull; ભોજન સમારંભ</span>
+                <span class="lang-sep"> / </span>
+                <span class="lang-en-inline">Day 1 Venue</span>
+              </span>
+              <span class="text-gold text-xl">🏛️</span>
+            </div>
+            <h3 class="lang-gu font-gujarati text-xl font-bold text-crimson pt-1">
+              શ્રીમાળી વાડી, આતરસુંબા
+            </h3>
+            <h4 class="lang-en font-cinzel text-base font-bold text-crimson-deep">
+              Shrimali Wadi, Atarsumba
+            </h4>
+            <p class="text-sm text-crimson-deep/85 font-cormorant leading-relaxed">
+              <span class="lang-gu font-gujarati text-xs sm:text-sm block">સ્વરુચિ ભોજન તથા માંગલિક પ્રસંગો &bull; આતરસુંબા, ગુજરાત</span>
+              <span class="lang-en block">Venue for Svaruchi Bhojan &amp; Day 1 Festivities &bull; Atarsumba, Gujarat</span>
+            </p>
+          </div>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=Shrimali+Wadi%2C+Atarsumba%2C+Gujarat" target="_blank" rel="noopener noreferrer"
+            class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-crimson-deep to-crimson text-gold-light hover:from-crimson hover:to-crimson-royal border border-gold font-semibold text-sm flex items-center justify-center gap-2 shadow transition-all active:scale-95">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <span>
+              <span class="lang-gu-inline font-gujarati">ગૂગલ મેપ્સમાં જુઓ</span>
+              <span class="lang-sep"> / </span>
+              <span class="lang-en-inline">Open in Google Maps</span>
+            </span>
+          </a>
+        </div>
+
+        <!-- Venue 2: Bhagatna Muvada -->
+        <div class="royal-scroll-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between gap-4">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-crimson text-gold-light text-xs font-semibold">
+                <span class="lang-gu-inline font-gujarati">દિવસ ૨ &bull; શુભ લગ્ન</span>
+                <span class="lang-sep"> / </span>
+                <span class="lang-en-inline">Day 2 Wedding Venue</span>
+              </span>
+              <span class="text-gold text-xl">🕌</span>
+            </div>
+            <h3 class="lang-gu font-gujarati text-xl font-bold text-crimson pt-1">
+              ભગતના મુવાડા
+            </h3>
+            <h4 class="lang-en font-cinzel text-base font-bold text-crimson-deep">
+              Bhagatna Muvada
+            </h4>
+            <p class="text-sm text-crimson-deep/85 font-cormorant leading-relaxed">
+              <span class="lang-gu font-gujarati text-xs sm:text-sm block">જાન આગમન, શુભ વિવાહ અને હસ્તમેળાપ &bull; ભગતના મુવાડા, ગુજરાત</span>
+              <span class="lang-en block">Venue for Jaan Arrival, Shubh Vivah &amp; Hasta Melap &bull; Bhagatna Muvada, Gujarat</span>
+            </p>
+          </div>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=Bhagatna+Muvada%2C+Gujarat" target="_blank" rel="noopener noreferrer"
+            class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-crimson-deep to-crimson text-gold-light hover:from-crimson hover:to-crimson-royal border border-gold font-semibold text-sm flex items-center justify-center gap-2 shadow transition-all active:scale-95">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <span>
+              <span class="lang-gu-inline font-gujarati">ગૂગલ મેપ્સમાં જુઓ</span>
+              <span class="lang-sep"> / </span>
+              <span class="lang-en-inline">Open in Google Maps</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE BLESSING WALL & WHATSAPP WISHES ==================== -->
+    <section id="blessings-section" class="reveal-section royal-scroll-card rounded-3xl p-5 sm:p-8 space-y-6">
+      <div class="text-center space-y-1">
+        <p class="font-gujarati text-gold-dark text-sm font-semibold">
+          <span class="lang-gu-inline">॥ શુભ આશીર્વાદ ॥</span>
+          <span class="lang-sep"> &bull; </span>
+          <span class="lang-en-inline font-cormorant italic text-base">Heartfelt Blessings</span>
+        </p>
+        <h2 class="font-cinzel text-2xl sm:text-3xl font-bold text-crimson">
+          <span class="lang-gu-inline font-gujarati">આશીર્વાદ અને શુભેચ્છાઓ</span>
+          <span class="lang-sep text-gold mx-1.5">&bull;</span>
+          <span class="lang-en-inline">Blessing Wall &amp; Wishes</span>
+        </h2>
+        <p class="font-cormorant text-crimson-deep/85 text-base sm:text-lg">
+          <span class="lang-gu font-gujarati text-xs sm:text-sm block">નવદંપતી માટે શુભેચ્છા સંદેશ પસંદ કરો, આશીર્વાદ દીવાલ પર લખો અથવા વોટ્સએપ દ્વારા મોકલો</span>
+          <span class="lang-en block">Select a royal Gujarati or English blessing template, post on the wall, or send directly via WhatsApp</span>
+        </p>
+      </div>
+
+      <!-- Quick Pre-filled Royal Templates -->
+      <div class="space-y-2">
+        <label class="block text-xs font-bold uppercase tracking-wider text-gold-dark">
+          <span class="lang-gu-inline font-gujarati">શુભેચ્છા સંદેશ પસંદ કરવા ટચ કરો:</span>
+          <span class="lang-sep"> / </span>
+          <span class="lang-en-inline">Tap a Blessing Template to Autofill:</span>
+        </label>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <button type="button" onclick="selectBlessingTemplate('ચિ. અલ્પેશ અને ચિ. રૂત્વીને લગ્નજીવનની ખૂબ ખૂબ શુભેચ્છાઓ! કુળદેવી શ્રી ઉમિયા માતાજી આપ બંનેનું દામ્પત્ય જીવન સુખ, શાંતિ અને સમૃદ્ધિથી ભરી દે.')"
+            class="text-left p-3 rounded-xl bg-ivory border border-gold/60 hover:border-crimson hover:bg-gold-pale/30 transition text-xs font-gujarati text-crimson-deep leading-relaxed">
+            "ચિ. અલ્પેશ અને ચિ. રૂત્વીને લગ્નજીવનની ખૂબ ખૂબ શુભેચ્છાઓ! કુળદેવી શ્રી ઉમિયા માતાજી આપ બંનેનું દામ્પત્ય જીવન સુખ, શાંતિ અને સમૃદ્ધિથી ભરી દે."
+          </button>
+          <button type="button" onclick="selectBlessingTemplate('Heartiest congratulations to Alpesh & Rutvi! May Kuldevi Shree Umiya Mataji & Lord Ganesha bless your new journey with eternal love, joy & prosperity.')"
+            class="text-left p-3 rounded-xl bg-ivory border border-gold/60 hover:border-crimson hover:bg-gold-pale/30 transition text-xs sm:text-sm font-cormorant text-crimson-deep leading-snug">
+            "Heartiest congratulations to Alpesh &amp; Rutvi! May Kuldevi Shree Umiya Mataji &amp; Lord Ganesha bless your new journey with eternal love, joy &amp; prosperity."
+          </button>
+        </div>
+      </div>
+
+      <!-- Guest Blessing Form -->
+      <form id="blessing-form" onsubmit="handleAddBlessing(event)" class="space-y-3 bg-ivory/90 p-4 sm:p-5 rounded-2xl border border-gold/50">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="guest-name" class="block text-xs font-bold text-crimson mb-1">
+              <span class="lang-gu-inline font-gujarati">આપનું નામ</span>
+              <span class="lang-sep"> / </span>
+              <span class="lang-en-inline">Your Name</span> *
+            </label>
+            <input type="text" id="guest-name" maxlength="80" required placeholder="e.g. Rajeshbhai Patel & Family / રાજેશભાઈ પટેલ"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-gold/60 focus:outline-none focus:border-crimson text-sm text-crimson-deep" />
+          </div>
+          <div>
+            <label for="guest-city" class="block text-xs font-bold text-crimson mb-1">
+              <span class="lang-gu-inline font-gujarati">ગામ / શહેર</span>
+              <span class="lang-sep"> / </span>
+              <span class="lang-en-inline">Village / City</span>
+            </label>
+            <input type="text" id="guest-city" maxlength="60" placeholder="e.g. Atarsumba / આતરસુંબા"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-gold/60 focus:outline-none focus:border-crimson text-sm text-crimson-deep" />
+          </div>
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-1">
+            <label for="guest-message" class="block text-xs font-bold text-crimson">
+              <span class="lang-gu-inline font-gujarati">શુભેચ્છા સંદેશ</span>
+              <span class="lang-sep"> / </span>
+              <span class="lang-en-inline">Your Blessing Message</span> *
+            </label>
+            <span id="char-counter" class="text-[11px] font-sans text-crimson-deep/65">0 / 350</span>
+          </div>
+          <textarea id="guest-message" rows="3" maxlength="350" required oninput="updateCharCounter()" placeholder="Write your blessings for Alpesh & Rutvi... / ચિ. અલ્પેશ અને ચિ. રૂત્વી માટે આશીર્વાદ લખો..."
+            class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-gold/60 focus:outline-none focus:border-crimson text-sm text-crimson-deep"></textarea>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
+          <button type="submit" id="submit-blessing-btn"
+            class="flex-1 py-2.5 px-4 rounded-xl bg-crimson text-gold-light hover:bg-crimson-deep border border-gold font-semibold text-sm flex items-center justify-center gap-2 shadow transition active:scale-95">
+            <span>✦
+              <span class="lang-gu-inline font-gujarati">આશીર્વાદ મૂકો</span>
+              <span class="lang-sep"> / </span>
+              <span class="lang-en-inline">Post on Blessing Wall</span>
+            </span>
+          </button>
+          <button type="button" onclick="sendBlessingViaWhatsApp()"
+            class="flex-1 py-2.5 px-4 rounded-xl bg-[#1E7E34] hover:bg-[#166327] text-white font-semibold text-sm flex items-center justify-center gap-2 shadow transition active:scale-95">
+            <span>💬
+              <span class="lang-gu-inline font-gujarati">વોટ્સએપ પર મોકલો</span>
+              <span class="lang-sep"> / </span>
+              <span class="lang-en-inline">Send on WhatsApp</span>
+            </span>
+          </button>
+        </div>
+      </form>
+
+      <!-- Live Blessing Wall List -->
+      <div class="space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <h3 class="font-cinzel text-xs sm:text-base font-bold text-crimson uppercase tracking-wider">
+            <span class="lang-gu-inline font-gujarati">પરિવાર અને સ્નેહીજનોના આશીર્વાદ</span>
+            <span class="lang-sep"> &bull; </span>
+            <span class="lang-en-inline">Family &amp; Friends Blessings</span> (<span id="blessing-count">2</span>)
+          </h3>
+          <span class="text-[11px] text-gold-dark font-cormorant italic shrink-0">
+            <span class="lang-gu-inline font-gujarati">સુરક્ષિત સંગ્રહ</span>
+            <span class="lang-sep">/</span>
+            <span class="lang-en-inline">Saved locally</span>
+          </span>
+        </div>
+        <div id="blessing-wall-list" class="space-y-3 max-h-80 overflow-y-auto pr-1">
+          <!-- Populated safely via DOM methods -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WEDDING MEMORIES & PHOTO SHARING ==================== -->
+    <section id="photos-section" class="reveal-section royal-scroll-card rounded-3xl p-5 sm:p-8 space-y-5 text-center">
+      <div class="space-y-1">
+        <p class="font-gujarati text-gold-dark text-sm font-semibold">
+          <span class="lang-gu-inline">॥ યાદગાર ક્ષણો ॥</span>
+          <span class="lang-sep"> &bull; </span>
+          <span class="lang-en-inline font-cormorant italic text-base">Cherished Moments</span>
+        </p>
+        <h2 class="font-cinzel text-2xl sm:text-3xl font-bold text-crimson">
+          <span class="lang-gu-inline font-gujarati">લગ્નની યાદગાર તસવીરો</span>
+          <span class="lang-sep text-gold mx-1.5">&bull;</span>
+          <span class="lang-en-inline">Wedding Moments &amp; Photos</span>
+        </h2>
+        <p class="font-cormorant text-crimson-deep/85 text-base sm:text-lg max-w-xl mx-auto">
+          <span class="lang-gu font-gujarati text-xs sm:text-sm block">આતરસુંબા કે ભગતના મુવાડાના લગ્ન પ્રસંગની યાદગાર તસવીરો અહીં જુઓ અને પરિવાર સાથે શેર કરો</span>
+          <span class="lang-en block">Captured special moments at Atarsumba or Bhagatna Muvada? Preview your photos here or share them with the family!</span>
+        </p>
+      </div>
+
+      <!-- Upload / Preview Dropzone -->
+      <div class="border-2 border-dashed border-gold rounded-2xl bg-ivory/80 p-4 sm:p-6">
+        <input type="file" id="photo-upload-input" accept="image/*" multiple class="hidden" onchange="handlePhotoPreview(event)" />
+        <label for="photo-upload-input" class="cursor-pointer flex flex-col items-center justify-center gap-2">
+          <div class="w-12 h-12 rounded-full bg-crimson/10 border border-gold text-crimson flex items-center justify-center text-xl">
+            📸
+          </div>
+          <span class="font-cinzel text-sm sm:text-base font-bold text-crimson">
+            <span class="lang-gu-inline font-gujarati">તસવીરો પસંદ કરવા અહીં ટચ કરો</span>
+            <span class="lang-sep"> / </span>
+            <span class="lang-en-inline">Tap to Select &amp; Preview Wedding Photos</span>
+          </span>
+          <span class="text-xs text-crimson-deep/75 font-cormorant">
+            <span class="lang-gu-inline font-gujarati">JPG, PNG, WEBP સપોર્ટેડ &bull; ત્વરિત પ્રિવ્યૂ</span>
+            <span class="lang-sep"> &bull; </span>
+            <span class="lang-en-inline">Supports JPG, PNG, WEBP &bull; Instant preview on your device</span>
+          </span>
+        </label>
+
+        <!-- Preview Grid -->
+        <div id="photo-preview-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-4 hidden"></div>
+      </div>
+
+      <!-- Share Photo / Invite Buttons -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+        <button type="button" onclick="sharePhotoOrInvite()"
+          class="w-full sm:w-auto px-6 py-3 rounded-xl bg-gradient-to-r from-crimson-deep via-crimson to-crimson-royal text-gold-light border border-gold font-semibold text-sm flex items-center justify-center gap-2 shadow-royal hover:opacity-95 transition active:scale-95">
+          <span>🔗
+            <span class="lang-gu-inline font-gujarati">આમંત્રણ / તસવીર શેર કરો</span>
+            <span class="lang-sep"> / </span>
+            <span class="lang-en-inline">Share Photo / Invite</span>
+          </span>
+        </button>
+        <button type="button" onclick="copyInviteLink()"
+          class="w-full sm:w-auto px-5 py-3 rounded-xl bg-ivory border border-gold text-crimson font-semibold text-sm flex items-center justify-center gap-2 hover:bg-gold-pale/40 transition active:scale-95">
+          <span>📋
+            <span class="lang-gu-inline font-gujarati">લિંક કોપી કરો</span>
+            <span class="lang-sep"> / </span>
+            <span class="lang-en-inline">Copy Invitation Link</span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="text-center pt-4 pb-8 space-y-2 text-crimson-deep/85">
+      <div class="flex items-center justify-center gap-3">
+        <span class="h-[1px] w-12 bg-gold/60"></span>
+        <span class="font-gujarati text-crimson font-bold text-base">
+          <span class="lang-gu-inline">॥ શુભ વિવાહ ॥</span>
+          <span class="lang-sep"> &bull; </span>
+          <span class="lang-en-inline font-cinzel text-sm">SHUBH VIVAH</span>
+        </span>
+        <span class="h-[1px] w-12 bg-gold/60"></span>
+      </div>
+      <p class="font-cinzel text-sm font-bold text-crimson">
+        <span class="lang-gu-inline font-gujarati">અલ્પેશ અને રૂત્વી</span>
+        <span class="lang-sep"> &bull; </span>
+        <span class="lang-en-inline">Alpesh &amp; Rutvi</span>
+      </p>
+      <p class="font-cormorant text-sm">
+        <span class="lang-gu-inline font-gujarati text-xs">આતરસુંબા &bull; ભગતના મુવાડા &bull; તા. ૧-૨-૨૦૨૧ અને ૨-૨-૨૦૨૧</span>
+        <span class="lang-sep"> | </span>
+        <span class="lang-en-inline">Atarsumba &bull; Bhagatna Muvada &bull; 01 &amp; 02 February 2021</span>
+      </p>
+    </footer>
+  </main>
+
+  <!-- ==================== STICKY BOTTOM MOBILE ACTION BAR ==================== -->
+  <nav aria-label="Quick Wedding Actions" class="fixed bottom-0 inset-x-0 z-40 bg-crimson-deep/95 backdrop-blur-md border-t border-gold/50 shadow-[0_-6px_24px_rgba(59,7,16,0.35)]">
+    <div class="max-w-3xl mx-auto px-2 py-2 grid grid-cols-4 gap-1.5 sm:gap-3">
+      <!-- Share Invite -->
+      <button type="button" onclick="shareInvitation()" class="flex flex-col items-center justify-center py-1.5 px-1 rounded-xl bg-gold text-crimson-deep font-bold text-[10px] sm:text-xs shadow active:scale-95 transition">
+        <svg class="w-4 h-4 mb-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+        </svg>
+        <span class="truncate max-w-full">
+          <span class="lang-gu-inline font-gujarati">શેર કરો</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-en-inline">Share</span>
+        </span>
+      </button>
+
+      <!-- Directions -->
+      <a href="#venues-section" class="flex flex-col items-center justify-center py-1.5 px-1 rounded-xl bg-crimson-royal/90 hover:bg-crimson text-gold-light border border-gold/40 font-semibold text-[10px] sm:text-xs active:scale-95 transition">
+        <svg class="w-4 h-4 mb-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+        </svg>
+        <span class="truncate max-w-full">
+          <span class="lang-gu-inline font-gujarati">સ્થળ</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-en-inline">Venues</span>
+        </span>
+      </a>
+
+      <!-- Add to Calendar -->
+      <button type="button" onclick="downloadFullWeddingICS()" class="flex flex-col items-center justify-center py-1.5 px-1 rounded-xl bg-crimson-royal/90 hover:bg-crimson text-gold-light border border-gold/40 font-semibold text-[10px] sm:text-xs active:scale-95 transition">
+        <svg class="w-4 h-4 mb-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+        </svg>
+        <span class="truncate max-w-full">
+          <span class="lang-gu-inline font-gujarati">કેલેન્ડર</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-en-inline">Save Dates</span>
+        </span>
+      </button>
+
+      <!-- Blessings -->
+      <a href="#blessings-section" class="flex flex-col items-center justify-center py-1.5 px-1 rounded-xl bg-crimson-royal/90 hover:bg-crimson text-gold-light border border-gold/40 font-semibold text-[10px] sm:text-xs active:scale-95 transition">
+        <svg class="w-4 h-4 mb-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+        </svg>
+        <span class="truncate max-w-full">
+          <span class="lang-gu-inline font-gujarati">આશીર્વાદ</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-en-inline">Blessings</span>
+        </span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    'use strict';
+
+    // Track current language state globally (Default: Gujarati)
+    let currentLangMode = 'gu';
+
+    // ---------------------------------------------------------
+    // 1. TOAST NOTIFICATION SYSTEM (No alert() used anywhere)
+    // ---------------------------------------------------------
+    let toastTimeout = null;
+    function showToast(message) {
+      const banner = document.getElementById('toast-banner');
+      const textEl = document.getElementById('toast-message');
+      if (!banner || !textEl) return;
+
+      textEl.textContent = message;
+      banner.classList.remove('opacity-0', '-translate-y-3', 'pointer-events-none');
+      banner.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        banner.classList.add('opacity-0', '-translate-y-3', 'pointer-events-none');
+        banner.classList.remove('opacity-100', 'translate-y-0');
+      }, 3600);
+    }
+
+    // ---------------------------------------------------------
+    // 2. LANGUAGE TOGGLE (ગુજરાતી / English)
+    // ---------------------------------------------------------
+    function setLanguage(mode) {
+      const targetMode = mode === 'en' ? 'en' : 'gu';
+      currentLangMode = targetMode;
+      document.body.setAttribute('data-lang', targetMode);
+      document.documentElement.lang = targetMode;
+      document.title = targetMode === 'gu'
+        ? 'શુભ વિવાહ — અલ્પેશ અને રૂત્વી'
+        : 'Shubh Vivah — Alpesh & Rutvi';
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.remove('bg-gold', 'text-crimson-deep', 'shadow');
+        btn.classList.add('text-gold-pale');
+        btn.setAttribute('aria-pressed', 'false');
+      });
+
+      const activeBtn = document.getElementById(`lang-${targetMode}`);
+      if (activeBtn) {
+        activeBtn.classList.add('bg-gold', 'text-crimson-deep', 'shadow');
+        activeBtn.classList.remove('text-gold-pale');
+        activeBtn.setAttribute('aria-pressed', 'true');
+      }
+
+      updateLocalizedPlaceholders(targetMode);
+
+      if (targetMode === 'gu') {
+        showToast('ભાષા: ગુજરાતી પસંદ કરવામાં આવી છે');
+      } else {
+        showToast('Language set to English');
+      }
+    }
+
+    function updateLocalizedPlaceholders(mode) {
+      const nameInput = document.getElementById('guest-name');
+      const cityInput = document.getElementById('guest-city');
+      const msgInput = document.getElementById('guest-message');
+
+      if (mode === 'en') {
+        if (nameInput) nameInput.placeholder = 'e.g. Rajeshbhai Patel & Family';
+        if (cityInput) cityInput.placeholder = 'e.g. Atarsumba';
+        if (msgInput) msgInput.placeholder = 'Write your heartfelt blessings for Alpesh & Rutvi...';
+      } else {
+        if (nameInput) nameInput.placeholder = 'દા.ત. રાજેશભાઈ પટેલ અને પરિવાર';
+        if (cityInput) cityInput.placeholder = 'દા.ત. આતરસુંબા';
+        if (msgInput) msgInput.placeholder = 'ચિ. અલ્પેશ અને ચિ. રૂત્વી માટે શુભેચ્છા સંદેશ લખો...';
+      }
+    }
+
+    // ---------------------------------------------------------
+    // 3. SCHEDULE DAY FILTER TABS
+    // ---------------------------------------------------------
+    function filterSchedule(day) {
+      const day1 = document.getElementById('day1-card');
+      const day2 = document.getElementById('day2-card');
+      if (!day1 || !day2) return;
+
+      document.querySelectorAll('.sched-tab').forEach(tab => {
+        tab.classList.remove('bg-crimson', 'text-gold-light', 'border-gold', 'shadow');
+        tab.classList.add('bg-ivory-parchment', 'text-crimson', 'border-gold/60');
+      });
+
+      const activeTab = document.getElementById(`tab-${day}`);
+      if (activeTab) {
+        activeTab.classList.add('bg-crimson', 'text-gold-light', 'border-gold', 'shadow');
+        activeTab.classList.remove('bg-ivory-parchment', 'text-crimson', 'border-gold/60');
+      }
+
+      if (day === 'day1') {
+        day1.classList.remove('hidden');
+        day2.classList.add('hidden');
+      } else if (day === 'day2') {
+        day1.classList.add('hidden');
+        day2.classList.remove('hidden');
+      } else {
+        day1.classList.remove('hidden');
+        day2.classList.remove('hidden');
+      }
+    }
+
+    // ---------------------------------------------------------
+    // 4. CALENDAR (.ICS) GENERATOR WITH ASIA/KOLKATA VTIMEZONE
+    // ---------------------------------------------------------
+    const IST_VTIMEZONE = [
+      'BEGIN:VTIMEZONE',
+      'TZID:Asia/Kolkata',
+      'X-LIC-LOCATION:Asia/Kolkata',
+      'BEGIN:STANDARD',
+      'TZOFFSETFROM:+0530',
+      'TZOFFSETTO:+0530',
+      'TZNAME:IST',
+      'DTSTART:19700101T000000',
+      'END:STANDARD',
+      'END:VTIMEZONE'
+    ].join('\r\n');
+
+    function escapeICSValue(text) {
+      return String(text || '')
+        .replace(/\\/g, '\\\\')
+        .replace(/;/g, '\\;')
+        .replace(/,/g, '\\,')
+        .replace(/\r?\n/g, '\\n');
+    }
+
+    function buildVEvent({ uid, dtStart, dtEnd, summary, location, description }) {
+      return [
+        'BEGIN:VEVENT',
+        `UID:${uid}`,
+        'DTSTAMP:20210115T063000Z',
+        `DTSTART;TZID=Asia/Kolkata:${dtStart}`,
+        `DTEND;TZID=Asia/Kolkata:${dtEnd}`,
+        `SUMMARY:${escapeICSValue(summary)}`,
+        `LOCATION:${escapeICSValue(location)}`,
+        `DESCRIPTION:${escapeICSValue(description)}`,
+        'STATUS:CONFIRMED',
+        'END:VEVENT'
+      ].join('\r\n');
+    }
+
+    function wrapVCalendar(eventsArray) {
+      return [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Alpesh & Rutvi Shubh Vivah//Bilingual Wedding Invite//EN',
+        'CALSCALE:GREGORIAN',
+        'METHOD:PUBLISH',
+        'X-WR-TIMEZONE:Asia/Kolkata',
+        IST_VTIMEZONE,
+        ...eventsArray,
+        'END:VCALENDAR'
+      ].join('\r\n');
+    }
+
+    function triggerICSDownload(filename, icsContent) {
+      try {
+        const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.setAttribute('download', filename);
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+        showToast(currentLangMode === 'gu'
+          ? `કેલેન્ડર ફાઇલ ડાઉનલોડ થઈ: ${filename}`
+          : `Calendar invite downloaded: ${filename}`);
+      } catch (err) {
+        showToast('Unable to download calendar file in this browser.');
+      }
+    }
+
+    function downloadSingleEventICS(title, startDT, endDT, location, description) {
+      const eventBlock = buildVEvent({
+        uid: `${startDT}-${Math.random().toString(36).slice(2, 8)}@alpesh-rutvi-vivah`,
+        dtStart: startDT,
+        dtEnd: endDT,
+        summary: title,
+        location: location,
+        description: description
+      });
+      const safeName = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.ics';
+      triggerICSDownload(safeName, wrapVCalendar([eventBlock]));
+    }
+
+    const DAY1_EVENTS = [
+      {
+        uid: 'day1-ganesh-sthapana@alpesh-rutvi-vivah',
+        dtStart: '20210201T064500',
+        dtEnd: '20210201T071500',
+        summary: 'ગણેશ સ્થાપના / Ganesh Sthapana - Alpesh & Rutvi',
+        location: 'Atarsumba, Gujarat',
+        description: 'વિઘ્નહર્તા શ્રી ગણેશજીની પૂજા અને સ્થાપના. Auspicious commencement of wedding rituals.'
+      },
+      {
+        uid: 'day1-mandap-muhurat@alpesh-rutvi-vivah',
+        dtStart: '20210201T071500',
+        dtEnd: '20210201T083000',
+        summary: 'મંડપ મુહૂર્ત / Mandap Muhurat - Alpesh & Rutvi',
+        location: 'Atarsumba, Gujarat',
+        description: 'વૈદિક મંત્રોચ્ચાર સાથે પવિત્ર લગ્ન મંડપનું સ્થાપન. Sacred sanctification of the wedding canopy.'
+      },
+      {
+        uid: 'day1-rudhu-mameru@alpesh-rutvi-vivah',
+        dtStart: '20210201T100000',
+        dtEnd: '20210201T103000',
+        summary: 'રૂડું મામેરું / Rudhu Mameru - Alpesh & Rutvi',
+        location: 'Atarsumba, Gujarat',
+        description: 'કરકરીયા નિવાસી શ્રી રણછોડદાસ મુળજીદાસ પટેલ (દાદાજી), મહેશલાલ રણછોડદાસ (મામા), સોનલબેન મહેશલાલ (મામી) પટેલ પરિવાર શોભાવશે.'
+      },
+      {
+        uid: 'day1-svaruchi-bhojan@alpesh-rutvi-vivah',
+        dtStart: '20210201T103000',
+        dtEnd: '20210201T130000',
+        summary: 'સ્વરુચિ ભોજન / Svaruchi Bhojan - Alpesh & Rutvi',
+        location: 'Shrimali Wadi, Atarsumba, Gujarat',
+        description: 'આપ સૌ સ્નેહીજનો માટે પ્રીતિભોજન. Festive wedding feast at Shrimali Wadi, Atarsumba.'
+      },
+      {
+        uid: 'day1-grah-shanti@alpesh-rutvi-vivah',
+        dtStart: '20210201T130000',
+        dtEnd: '20210201T160000',
+        summary: 'ગ્રહશાંતિ / Grah Shanti - Alpesh & Rutvi',
+        location: 'Atarsumba, Gujarat',
+        description: 'નવગ્રહોની શાંતિ અને સુખ-સમૃદ્ધિ માટે પવિત્ર હવન અને પૂજન. Sacred fire ritual.'
+      },
+      {
+        uid: 'day1-varghodo@alpesh-rutvi-vivah',
+        dtStart: '20210201T210000',
+        dtEnd: '20210201T233000',
+        summary: 'વરઘોડો / Varghodo - Alpesh & Rutvi',
+        location: 'Atarsumba, Gujarat',
+        description: 'ઢોલ-નગારા અને ઉત્સાહભેર ભવ્ય વરઘોડો. Joyous royal wedding procession.'
+      }
+    ];
+
+    const DAY2_EVENTS = [
+      {
+        uid: 'day2-jaan-prasthan@alpesh-rutvi-vivah',
+        dtStart: '20210202T100000',
+        dtEnd: '20210202T113000',
+        summary: 'જાન પ્રસ્થાન / Jaan Prasthan - Alpesh & Rutvi',
+        location: 'Atarsumba to Bhagatna Muvada, Gujarat',
+        description: 'તા. ૨-૨-૨૦૨૧ ના સવારે ૧૦-૦૦ કલાકે આતરસુંબાથી નીકળી ભગતના મુવાડા મુકામે જશે. Groom procession departs from Atarsumba to Bhagatna Muvada.'
+      },
+      {
+        uid: 'day2-shubh-vivah@alpesh-rutvi-vivah',
+        dtStart: '20210202T123900',
+        dtEnd: '20210202T143000',
+        summary: 'શુભ વિવાહ / હસ્તમેળાપ - Alpesh & Rutvi',
+        location: 'Bhagatna Muvada, Gujarat',
+        description: 'પવિત્ર અગ્નિની સાક્ષીએ સપ્તપદી અને હસ્તમેળાપ (બપોરે ૧૨-૩૯ કલાકે). Sacred union and Hasta Melap at Bhagatna Muvada at 12:39 PM.'
+      }
+    ];
+
+    function downloadDayICS(dayKey) {
+      if (dayKey === 'day1') {
+        const blocks = DAY1_EVENTS.map(buildVEvent);
+        triggerICSDownload('alpesh-rutvi-day1-01feb2021.ics', wrapVCalendar(blocks));
+      } else {
+        const blocks = DAY2_EVENTS.map(buildVEvent);
+        triggerICSDownload('alpesh-rutvi-day2-02feb2021.ics', wrapVCalendar(blocks));
+      }
+    }
+
+    function downloadFullWeddingICS() {
+      const allBlocks = [...DAY1_EVENTS, ...DAY2_EVENTS].map(buildVEvent);
+      triggerICSDownload('alpesh-rutvi-shubh-vivah-full.ics', wrapVCalendar(allBlocks));
+    }
+
+    // ---------------------------------------------------------
+    // 5. WEB AUDIO API TRADITIONAL RAGA KALYAN AMBIENT SYNTH
+    // ---------------------------------------------------------
+    let audioCtx = null;
+    let masterGainNode = null;
+    let isMusicPlaying = false;
+    let melodyTimer = null;
+    let noteIndex = 0;
+
+    // Peaceful Raga Yaman / Kalyan frequencies (Sa, Re, Ga, Ma#, Pa, Dha, Ni, Sa')
+    const RAGA_NOTES = [261.63, 293.66, 329.63, 369.99, 392.00, 440.00, 493.88, 523.25, 493.88, 392.00, 329.63, 293.66];
+
+    function stopMelodyLoop() {
+      if (melodyTimer !== null) {
+        clearInterval(melodyTimer);
+        melodyTimer = null;
+      }
+      if (masterGainNode && audioCtx) {
+        try {
+          masterGainNode.gain.setTargetAtTime(0.0001, audioCtx.currentTime, 0.08);
+        } catch (e) { /* Ignore closed context */ }
+      }
+    }
+
+    function playPluckNote(freq) {
+      if (!audioCtx || !masterGainNode || !isMusicPlaying) return;
+      try {
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const subOsc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+
+        subOsc.type = 'triangle';
+        subOsc.frequency.setValueAtTime(freq * 0.5, now);
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(0.18, now + 0.08);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.45);
+
+        osc.connect(gain);
+        subOsc.connect(gain);
+        gain.connect(masterGainNode);
+
+        osc.start(now);
+        subOsc.start(now);
+        osc.stop(now + 1.5);
+        subOsc.stop(now + 1.5);
+      } catch (e) { /* Safely ignore audio scheduling edge cases */ }
+    }
+
+    function updateMusicButtonUI(playing) {
+      const iconOff = document.getElementById('icon-music-off');
+      const iconOn = document.getElementById('icon-music-on');
+      const toggleBtn = document.getElementById('music-toggle-btn');
+      if (toggleBtn) {
+        toggleBtn.setAttribute('aria-pressed', playing ? 'true' : 'false');
+      }
+      if (!iconOff || !iconOn) return;
+      if (playing) {
+        iconOff.classList.add('hidden');
+        iconOn.classList.remove('hidden');
+      } else {
+        iconOn.classList.add('hidden');
+        iconOff.classList.remove('hidden');
+      }
+    }
+
+    function stopAndCleanupAudio() {
+      isMusicPlaying = false;
+      stopMelodyLoop();
+      updateMusicButtonUI(false);
+      if (audioCtx && audioCtx.state !== 'closed') {
+        audioCtx.close().catch(() => {});
+        audioCtx = null;
+        masterGainNode = null;
+      }
+    }
+
+    function toggleRoyalMusic() {
+      const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+      if (!AudioContextClass) {
+        showToast(currentLangMode === 'gu'
+          ? 'આ બ્રાઉઝરમાં ઓડિયો સપોર્ટેડ નથી.'
+          : 'Audio playback is not supported in this browser.');
+        return;
+      }
+
+      if (!audioCtx || audioCtx.state === 'closed') {
+        audioCtx = new AudioContextClass();
+        masterGainNode = audioCtx.createGain();
+        masterGainNode.gain.setValueAtTime(0.28, audioCtx.currentTime);
+        masterGainNode.connect(audioCtx.destination);
+      }
+
+      if (!isMusicPlaying) {
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume().catch(() => {});
+        }
+        masterGainNode.gain.setTargetAtTime(0.28, audioCtx.currentTime, 0.05);
+        isMusicPlaying = true;
+        updateMusicButtonUI(true);
+
+        stopMelodyLoop();
+        playPluckNote(RAGA_NOTES[noteIndex % RAGA_NOTES.length]);
+        noteIndex++;
+        melodyTimer = setInterval(() => {
+          if (!isMusicPlaying) return;
+          playPluckNote(RAGA_NOTES[noteIndex % RAGA_NOTES.length]);
+          noteIndex++;
+        }, 1150);
+
+        showToast(currentLangMode === 'gu'
+          ? 'મંગલ રાગ કલ્યાણ શરૂ કરવામાં આવ્યો છે'
+          : 'Playing auspicious Raga Kalyan wedding melody');
+      } else {
+        isMusicPlaying = false;
+        stopMelodyLoop();
+        updateMusicButtonUI(false);
+        showToast(currentLangMode === 'gu'
+          ? 'સંગીત બંધ કરવામાં આવ્યું છે'
+          : 'Wedding melody paused');
+      }
+    }
+
+    window.addEventListener('pagehide', stopAndCleanupAudio);
+    window.addEventListener('beforeunload', stopAndCleanupAudio);
+
+    // ---------------------------------------------------------
+    // 6. INTERACTIVE BLESSING WALL (Safe LocalStorage + XSS Safe)
+    // ---------------------------------------------------------
+    const STORAGE_KEY = 'alpesh_rutvi_blessings_v1';
+    const defaultBlessings = [
+      {
+        name: 'નરેશભાઈ અને નિરમાબેન પટેલ પરિવાર',
+        city: 'આતરસુંબા / Atarsumba',
+        message: 'કુળદેવી શ્રી ઉમિયા માતાજી અને શ્રી ગણેશજીની કૃપાથી ચિ. અલ્પેશ અને ચિ. રૂત્વીનું દામ્પત્ય જીવન સદાય સુખમય અને મંગલમય રહે તેવા હૃદયપૂર્વકના આશીર્વાદ.',
+        date: 'Family Blessing'
+      },
+      {
+        name: 'શ્રીમાળી અને મિત્ર મંડળ',
+        city: 'ભગતના મુવાડા / Bhagatna Muvada',
+        message: 'નવદંપતીને હૃદયપૂર્વકના આશીર્વાદ અને શુભકામનાઓ. શુભ વિવાહ! Heartiest congratulations Alpesh & Rutvi!',
+        date: 'Wedding Wishes'
+      }
+    ];
+
+    let inMemoryBlessings = [...defaultBlessings];
+
+    function loadBlessings() {
+      try {
+        const raw = window.localStorage.getItem(STORAGE_KEY);
+        if (!raw) return [...inMemoryBlessings];
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          inMemoryBlessings = parsed;
+          return parsed;
+        }
+      } catch (e) {
+        // Fallback smoothly in sandboxed/private mode
+      }
+      return [...inMemoryBlessings];
+    }
+
+    function saveBlessings(list) {
+      inMemoryBlessings = list;
+      try {
+        window.localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+      } catch (e) {
+        // Ignore storage quota / iframe restrictions
+      }
+    }
+
+    function renderBlessingWall() {
+      const listEl = document.getElementById('blessing-wall-list');
+      const countEl = document.getElementById('blessing-count');
+      if (!listEl || !countEl) return;
+
+      const items = loadBlessings();
+      countEl.textContent = String(items.length);
+      listEl.innerHTML = '';
+
+      items.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'p-3.5 sm:p-4 rounded-2xl bg-white/95 border border-gold/50 shadow-sm text-left space-y-1.5';
+
+        const header = document.createElement('div');
+        header.className = 'flex items-center justify-between gap-2';
+
+        const authorWrap = document.createElement('div');
+        authorWrap.className = 'flex flex-wrap items-center gap-1.5';
+
+        const authorSpan = document.createElement('span');
+        authorSpan.className = 'font-bold text-crimson text-sm font-gujarati';
+        authorSpan.textContent = item.name;
+        authorWrap.appendChild(authorSpan);
+
+        if (item.city) {
+          const cityBadge = document.createElement('span');
+          cityBadge.className = 'text-xs text-gold-dark font-semibold bg-gold-pale/45 px-2 py-0.5 rounded-full';
+          cityBadge.textContent = item.city;
+          authorWrap.appendChild(cityBadge);
+        }
+
+        const dateSpan = document.createElement('span');
+        dateSpan.className = 'text-[11px] text-crimson-deep/60 shrink-0';
+        dateSpan.textContent = item.date || 'Blessing';
+
+        header.appendChild(authorWrap);
+        header.appendChild(dateSpan);
+
+        const msgP = document.createElement('p');
+        msgP.className = 'text-sm text-crimson-deep/95 font-gujarati leading-relaxed whitespace-pre-line';
+        msgP.textContent = item.message;
+
+        card.appendChild(header);
+        card.appendChild(msgP);
+        listEl.appendChild(card);
+      });
+    }
+
+    function updateCharCounter() {
+      const msgInput = document.getElementById('guest-message');
+      const counter = document.getElementById('char-counter');
+      if (!msgInput || !counter) return;
+      counter.textContent = `${msgInput.value.length} / 350`;
+    }
+
+    function selectBlessingTemplate(text) {
+      const msgInput = document.getElementById('guest-message');
+      if (!msgInput) return;
+      msgInput.value = text;
+      updateCharCounter();
+      msgInput.focus();
+      showToast(currentLangMode === 'gu'
+        ? 'શુભેચ્છા સંદેશ પસંદ થઈ ગયો છે'
+        : 'Blessing template selected!');
+    }
+
+    function handleAddBlessing(event) {
+      event.preventDefault();
+      const nameInput = document.getElementById('guest-name');
+      const cityInput = document.getElementById('guest-city');
+      const msgInput = document.getElementById('guest-message');
+      if (!nameInput || !cityInput || !msgInput) return;
+
+      const name = nameInput.value.trim();
+      const city = cityInput.value.trim();
+      const message = msgInput.value.trim();
+
+      if (!name || !message) {
+        showToast('Please enter your name and blessing message.');
+        return;
+      }
+
+      const items = loadBlessings();
+      items.unshift({
+        name,
+        city,
+        message,
+        date: new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' })
+      });
+      saveBlessings(items);
+      renderBlessingWall();
+
+      nameInput.value = '';
+      cityInput.value = '';
+      msgInput.value = '';
+      updateCharCounter();
+      showToast(currentLangMode === 'gu'
+        ? 'આપના શુભ આશીર્વાદ સફળતાપૂર્વક ઉમેરાયા છે!'
+        : 'Your heartfelt blessing has been posted!');
+    }
+
+    function sendBlessingViaWhatsApp() {
+      const nameInput = document.getElementById('guest-name');
+      const cityInput = document.getElementById('guest-city');
+      const msgInput = document.getElementById('guest-message');
+
+      const name = nameInput && nameInput.value.trim() ? nameInput.value.trim() : 'Well-Wisher';
+      const city = cityInput && cityInput.value.trim() ? ` (${cityInput.value.trim()})` : '';
+      const message = msgInput && msgInput.value.trim()
+        ? msgInput.value.trim()
+        : 'ચિ. અલ્પેશ અને ચિ. રૂત્વીને લગ્નજીવનની ખૂબ ખૂબ શુભેચ્છાઓ! Heartiest congratulations on your Shubh Vivah!';
+
+      const fullText = `॥ ॐ श्री गणेशाय नमः ॥\n*Shubh Vivah — Alpesh & Rutvi*\n\n${message}\n\n— With warm blessings,\n*${name}${city}*`;
+      const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(fullText)}`;
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    }
+
+    // ---------------------------------------------------------
+    // 7. WEDDING PHOTO PREVIEW & SAFE REMOVAL
+    // ---------------------------------------------------------
+    let selectedPhotoFiles = [];
+
+    function handlePhotoPreview(event) {
+      const inputEl = event.target;
+      const files = Array.from(inputEl.files || []);
+      const grid = document.getElementById('photo-preview-grid');
+      if (!grid || files.length === 0) return;
+
+      const MAX_FILE_BYTES = 10 * 1024 * 1024; // 10 MB per image
+      const validImages = files.filter(f => f.type && f.type.startsWith('image/') && f.size <= MAX_FILE_BYTES);
+      if (validImages.length === 0) {
+        inputEl.value = '';
+        showToast(currentLangMode === 'gu'
+          ? 'કૃપા કરીને 10MB થી નાની યોગ્ય તસવીર (JPG, PNG, WEBP) પસંદ કરો.'
+          : 'Please select valid image files under 10MB (JPG, PNG, WEBP).');
+        return;
+      }
+
+      selectedPhotoFiles = validImages.slice(0, 6);
+      grid.innerHTML = '';
+      grid.classList.remove('hidden');
+
+      selectedPhotoFiles.forEach((file) => {
+        const reader = new FileReader();
+        reader.onload = function (e) {
+          const wrapper = document.createElement('div');
+          wrapper.className = 'relative rounded-xl overflow-hidden border border-gold shadow-sm aspect-square bg-white group';
+
+          const img = document.createElement('img');
+          img.src = e.target.result;
+          img.alt = file.name || 'Wedding Photo';
+          img.className = 'w-full h-full object-cover';
+
+          const removeBtn = document.createElement('button');
+          removeBtn.type = 'button';
+          removeBtn.setAttribute('aria-label', 'Remove photo');
+          removeBtn.textContent = '✕';
+          removeBtn.className = 'absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-crimson-deep/90 text-gold-light border border-gold text-xs font-bold flex items-center justify-center shadow hover:bg-crimson';
+          removeBtn.onclick = function () {
+            selectedPhotoFiles = selectedPhotoFiles.filter(f => f !== file);
+            wrapper.remove();
+            if (grid.children.length === 0) {
+              grid.classList.add('hidden');
+              inputEl.value = '';
+            }
+          };
+
+          wrapper.appendChild(img);
+          wrapper.appendChild(removeBtn);
+          grid.appendChild(wrapper);
+        };
+        reader.readAsDataURL(file);
+      });
+
+      showToast(currentLangMode === 'gu'
+        ? `${selectedPhotoFiles.length} તસવીર પ્રિવ્યૂ માટે તૈયાર છે`
+        : `${selectedPhotoFiles.length} photo(s) ready to preview & share!`);
+    }
+
+    // ---------------------------------------------------------
+    // 8. SHARE INVITATION, PHOTOS & CLIPBOARD COPY
+    // ---------------------------------------------------------
+    function getShareText() {
+      return `॥ ॐ श्री गणेशाय नमः ॥\n॥ શ્રી ઉમિયા માતાજી પ્રસન્ન ॥\n\nપ્રતિષ્ઠિત ગામ આતરસુંબા નિવાસી નરેશભાઈ પુજાભાઈ પટેલના સુપુત્ર ચિ. અલ્પેશ ના શુભ લગ્ન ગામ ભગતના મુવાડા નિવાસી શ્રી કમલેશલાલ શ્રીધરદાસ પટેલની સુપુત્રી ચિ. રૂત્વી સાથે તા. ૧-૨-૨૦૨૧ અને ૨-૨-૨૦૨૧ ના શુભદિને નિરધાર્યા છે.\n\nYou are cordially invited to the Shubh Vivah of Alpesh & Rutvi on 01 & 02 February 2021 at Atarsumba & Bhagatna Muvada.\n\nView Invitation & Venue Directions:\n${window.location.href}`;
+    }
+
+    async function shareInvitation() {
+      const shareData = {
+        title: 'શુભ વિવાહ | Shubh Vivah — Alpesh & Rutvi',
+        text: getShareText(),
+        url: window.location.href
+      };
+
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+      }
+
+      const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(getShareText())}`;
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    }
+
+    async function sharePhotoOrInvite() {
+      if (selectedPhotoFiles.length > 0 && navigator.share && navigator.canShare) {
+        try {
+          if (navigator.canShare({ files: selectedPhotoFiles })) {
+            await navigator.share({
+              title: 'Alpesh & Rutvi Wedding Moments',
+              text: 'Cherished moments from the Shubh Vivah of Alpesh & Rutvi!',
+              files: selectedPhotoFiles
+            });
+            return;
+          }
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+      }
+      await shareInvitation();
+    }
+
+    function copyInviteLink() {
+      const urlToCopy = window.location.href;
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = urlToCopy;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'fixed';
+        tempInput.style.left = '-9999px';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        const copied = document.execCommand('copy');
+        document.body.removeChild(tempInput);
+
+        if (copied) {
+          showToast(currentLangMode === 'gu'
+            ? 'આમંત્રણ લિંક કોપી થઈ ગઈ છે!'
+            : 'Invitation link copied to clipboard!');
+          return;
+        }
+      } catch (e) { /* Fallback to Clipboard API */ }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(urlToCopy)
+          .then(() => showToast('Invitation link copied to clipboard!'))
+          .catch(() => showToast('Please copy the link from your browser address bar.'));
+      } else {
+        showToast('Please copy the link from your browser address bar.');
+      }
+    }
+
+    // ---------------------------------------------------------
+    // 9. SCROLL REVEAL & INITIALIZATION
+    // ---------------------------------------------------------
+    document.addEventListener('DOMContentLoaded', () => {
+      document.body.setAttribute('data-lang', 'gu');
+      updateLocalizedPlaceholders('gu');
+      renderBlessingWall();
+      updateCharCounter();
+
+      const sections = document.querySelectorAll('.reveal-section');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+
+        sections.forEach(sec => observer.observe(sec));
+      } else {
+        sections.forEach(sec => sec.classList.add('visible'));
+      }
+    });
+  </script>
+</body>
+</html>
